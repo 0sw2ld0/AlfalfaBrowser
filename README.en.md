@@ -4,7 +4,7 @@ Do you have your own agent or your own harness? Give it a real browser: AlfalfaB
 
 Website: [alfalfabrowser.cuycoders.dev](https://alfalfabrowser.cuycoders.dev) · [Español](README.md)
 
-> **Status: version 0.8.0, a test release. It is not on npm.** Before submitting forms, buying, uploading or downloading files, or running JavaScript, AlfalfaBrowser asks for your approval in a system dialog. That detection is a heuristic: a button in a web app that does not belong to a form and does not look like a purchase is clicked without asking, so supervise the agent on important accounts. Real-world use has only been tested on macOS. On Linux and Windows the automated tests run, and they use a simulated approver instead of the system dialog.
+> **Status: version 0.8.1, a test release. It is not on npm.** Before submitting forms, buying, uploading or downloading files, or running JavaScript, AlfalfaBrowser asks for your approval in a system dialog. That detection is a heuristic: a button in a web app that does not belong to a form and does not look like a purchase is clicked without asking, so supervise the agent on important accounts. Real-world use has only been tested on macOS. On Linux and Windows the automated tests run, and they use a simulated approver instead of the system dialog.
 
 ## Why AlfalfaBrowser
 
@@ -12,7 +12,7 @@ Website: [alfalfabrowser.cuycoders.dev](https://alfalfabrowser.cuycoders.dev) ·
 - **No admin rights.** It is a single executable that lives in a folder of your user account (`~/.local/bin`, `%LOCALAPPDATA%\Programs`), with no `sudo`. It installs no extensions. It uses the Chrome, Edge, Brave… you already have, with its own profile, separate from yours. Approvals appear in the normal system dialog; on macOS, through `osascript`, without asking for the Accessibility permission.
 - **You approve what is sensitive.** Submitting forms, buying, uploading or downloading files and running JavaScript wait until you say yes.
 - **Few tokens.** The agent reads a compact snapshot of the page, with refs to act on each element. With `--diff` it sees only what changed, and with `find` it looks for an element on a large page.
-- **You see what it does.** A leaf-shaped cursor shows where it clicks. From the next release, a green border and the notice "AlfalfaBrowser en uso" ("AlfalfaBrowser in use") also mark the tab: it is already on `main`, but not in 0.8.0. None of that appears in screenshots.
+- **You see what it does.** A leaf-shaped cursor shows where it clicks, and a green border and the notice "AlfalfaBrowser en uso" ("AlfalfaBrowser in use") mark the tab. None of that appears in screenshots.
 
 ## Contents
 
@@ -46,7 +46,7 @@ mkdir -p ~/.local/bin
 Download it with `curl`. That way macOS does not block it; if you download it with a browser, Gatekeeper stops it until you allow it in System Settings:
 
 ```bash
-curl -fLo ~/.local/bin/alfalfabrowser https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.0/alfalfabrowser-macos-arm64
+curl -fLo ~/.local/bin/alfalfabrowser https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.1/alfalfabrowser-macos-arm64
 ```
 
 ```bash
@@ -107,7 +107,7 @@ alfalfabrowser setup claude-code
 Each platform has its binary in [Releases](https://github.com/0sw2ld0/AlfalfaBrowser/releases). For example, on a Mac with Apple Silicon, in the current folder:
 
 ```bash
-curl -fLo alfalfabrowser https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.0/alfalfabrowser-macos-arm64 && chmod +x alfalfabrowser
+curl -fLo alfalfabrowser https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.1/alfalfabrowser-macos-arm64 && chmod +x alfalfabrowser
 ```
 
 Use `alfalfabrowser-macos-x64`, `alfalfabrowser-linux-x64`, `alfalfabrowser-linux-arm64` or `alfalfabrowser-windows-x64.exe` for your machine, and run it as `./alfalfabrowser`. To have it on your `PATH`, do as in the [quick start](#quick-start). Checksums are in `SHA256SUMS`. On Windows, see [Windows](#windows).
@@ -119,7 +119,7 @@ The binaries are not signed. macOS blocks one downloaded with a browser until yo
 With Node.js 20 or later:
 
 ```bash
-npm install -g https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.0/alfalfabrowser-0.8.0.tgz
+npm install -g https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.1/alfalfabrowser-0.8.1.tgz
 ```
 
 If Node.js is installed system-wide, `npm install -g` may ask for `sudo`. The executable above does not need it.
@@ -282,7 +282,7 @@ alfalfabrowser daemon stop
 
 When it clicks or hovers over an element in a window opened by AlfalfaBrowser, the leaf from [AlfalfaDesktop 0.1.1](https://github.com/0sw2ld0/AlfalfaDesktop/tree/v0.1.1) appears. Its tip marks the point of interaction.
 
-From the next release (already on `main`, not in 0.8.0), in those same windows a green border and the notice "AlfalfaBrowser en uso" ("AlfalfaBrowser in use") mark the tab while the agent navigates, interacts with the page or waits for a change. The notice disappears when it finishes or hands over control.
+In those same windows, a green border and the notice "AlfalfaBrowser en uso" ("AlfalfaBrowser in use") mark the tab while the agent navigates, interacts with the page or waits for a change. The notice disappears when it finishes or hands over control.
 
 The border, the notice and the leaf are left out of the tool's screenshots, which keep a clean image of the page.
 
@@ -469,10 +469,10 @@ $ProgressPreference = 'SilentlyContinue'
 ```
 
 ```powershell
-Invoke-WebRequest -Uri https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.0/alfalfabrowser-windows-x64.exe -OutFile "$dir\alfalfabrowser.exe"
+Invoke-WebRequest -Uri https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.1/alfalfabrowser-windows-x64.exe -OutFile "$dir\alfalfabrowser.exe"
 ```
 
-Check that it arrived intact. The result must match the `alfalfabrowser-windows-x64.exe` line in [`SHA256SUMS`](https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.0/SHA256SUMS):
+Check that it arrived intact. The result must match the `alfalfabrowser-windows-x64.exe` line in [`SHA256SUMS`](https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.1/SHA256SUMS):
 
 ```powershell
 (Get-FileHash "$dir\alfalfabrowser.exe" -Algorithm SHA256).Hash.ToLower()
@@ -499,7 +499,7 @@ Unblock-File "$env:LOCALAPPDATA\Programs\alfalfabrowser\alfalfabrowser.exe"
 ### Option 2: with npm
 
 ```powershell
-npm install -g https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.0/alfalfabrowser-0.8.0.tgz
+npm install -g https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.1/alfalfabrowser-0.8.1.tgz
 ```
 
 npm puts the `alfalfabrowser` command in its global folder, which is already on the `PATH` if you installed Node.js with its installer.
@@ -721,7 +721,7 @@ GitHub Actions CI runs the tests on macOS, Linux and Windows on every pull reque
 Change the version in `package.json` and `package-lock.json`:
 
 ```bash
-npm version 0.8.0 --no-git-tag-version
+npm version 0.8.1 --no-git-tag-version
 ```
 
 Put the same version in `src/core/version.ts`, because a test checks that they match. Also update the installation URLs in [README.md](README.md) and in this file, and commit.
@@ -731,7 +731,7 @@ The version PR is reviewed and merged before tagging. Tagging and publishing req
 Create the tag and push it only after that sign-off:
 
 ```bash
-git tag v0.8.0 && git push origin v0.8.0
+git tag v0.8.1 && git push origin v0.8.1
 ```
 
 The `Release` workflow checks that the tag matches the version, runs the tests and builds the binaries and the `.tgz` package with their `SHA256SUMS`. Then it creates a draft release on GitHub: review it and publish it from there.

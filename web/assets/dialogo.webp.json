@@ -1,4 +1,4 @@
 {
-  "prompt": "Origen: captura real (screencapture -l) del diálogo de aprobación de AlfalfaBrowser 0.8.0 en macOS, tomada el 2026-12-20 al pulsar «Agregar a mi canasta» en cuymercado.cuycoders.dev; convertida a WebP con cwebp -q 88. No generada.",
-  "createdAt": "2026-12-20T19:50:18.221Z"
+  "prompt": "Origen: captura real (screencapture -l) de la alerta de aprobación de AlfalfaBrowser 0.8.1 en macOS 26.5, mostrada por createNativeApprover con la misma descripción que dio la 0.8.0 al pulsar «Agregar a mi canasta» en cuymercado.cuycoders.dev; se dejó caducar sin aprobar. Convertida a WebP con cwebp -q 88. No generada.",
+  "createdAt": "2026-12-20T20:37:28.000Z"
 }
