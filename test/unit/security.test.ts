@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { dialogCommands } from "../../src/core/security/approver.js";
+import { dialogCommands, dialogMessage } from "../../src/core/security/approver.js";
 import { redactParams } from "../../src/core/security/audit.js";
 import { ConfirmationStore } from "../../src/core/security/confirm.js";
 import { defaultPolicy, isUrlAllowed } from "../../src/core/security/policy.js";
@@ -53,33 +53,45 @@ describe("teclas en campos sensibles", () => {
 describe("diálogo nativo", () => {
   const hostile = `"; do shell script "rm -rf ~" --"`;
 
+  const scriptsOf = (args: string[]) => args.filter((_, index) => args[index - 1] === "-e").join(" ");
+
   it("en macOS pasa el texto como argumento y no dentro del script", () => {
-    const [dialog] = dialogCommands("darwin", hostile, 30);
-    const scripts = dialog!.args.filter((_, index) => dialog!.args[index - 1] === "-e");
-    expect(scripts.join(" ")).not.toContain("rm -rf");
-    expect(dialog!.args).toContain(hostile);
-    expect(scripts.join(" ")).toContain(`default button "Rechazar"`);
+    const [alert, classic] = dialogCommands("darwin", dialogMessage("approval", hostile), 30);
+    for (const dialog of [alert!, classic!]) {
+      expect(scriptsOf(dialog.args)).not.toContain("rm -rf");
+      expect(dialog.args.some((arg) => arg.includes(hostile))).toBe(true);
+    }
+    expect(alert!.args.slice(0, 2)).toEqual(["-l", "JavaScript"]);
+    expect(alert!.args.indexOf("Rechazar")).toBeLessThan(alert!.args.indexOf("Aprobar"));
+    expect(scriptsOf(classic!.args)).toContain(`default button "Rechazar"`);
   });
 
   it("en macOS solo aprueba con el botón Aprobar y sin agotar el tiempo", () => {
-    const { interpret } = dialogCommands("darwin", "x", 30)[0]!;
-    expect(interpret(0, "Aprobar|false\n")).toBe("approved");
-    expect(interpret(0, "Rechazar|false\n")).toBe("denied");
-    expect(interpret(0, "|true\n")).toBe("denied");
-    expect(interpret(1, "")).toBeNull();
+    for (const { interpret } of dialogCommands("darwin", dialogMessage("approval", "x"), 30)) {
+      expect(interpret(0, "Aprobar|false\n")).toBe("approved");
+      expect(interpret(0, "Rechazar|false\n")).toBe("denied");
+      expect(interpret(0, "|true\n")).toBe("denied");
+      expect(interpret(1, "")).toBeNull();
+    }
+  });
+
+  it("en macOS vuelve al diálogo clásico si la alerta no responde como se espera", () => {
+    const [alert] = dialogCommands("darwin", dialogMessage("approval", "x"), 30);
+    expect(alert!.interpret(0, "")).toBeNull();
+    expect(alert!.interpret(0, "Aprobar|true")).toBeNull();
   });
 
   it("en Windows pasa el texto por una variable de entorno", () => {
-    const [dialog] = dialogCommands("win32", hostile, 30);
+    const [dialog] = dialogCommands("win32", dialogMessage("approval", hostile), 30);
     expect(dialog!.args.join(" ")).not.toContain("rm -rf");
-    expect(dialog!.env?.CUYBROWSER_DIALOG_TEXT).toBe(hostile);
+    expect(dialog!.env?.CUYBROWSER_DIALOG_TEXT).toContain(hostile);
   });
 
   it("en Linux desactiva el marcado y no ofrece diálogo sin sesión gráfica", () => {
-    const [zenity] = dialogCommands("linux", "<b>x</b>", 30, { DISPLAY: ":0" });
+    const [zenity] = dialogCommands("linux", dialogMessage("approval", "<b>x</b>"), 30, { DISPLAY: ":0" });
     expect(zenity!.args).toContain("--no-markup");
     expect(zenity!.interpret(5, "")).toBe("denied");
-    expect(dialogCommands("linux", "x", 30, {})).toEqual([]);
+    expect(dialogCommands("linux", dialogMessage("approval", "x"), 30, {})).toEqual([]);
   });
 });
 
