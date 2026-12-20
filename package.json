@@ -1,6 +1,6 @@
 {
   "name": "alfalfabrowser",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "description": "Control de Chrome u otro navegador de su mismo motor para agentes de IA por MCP, CLI y HTTP local, con confirmación humana y snapshots eficientes en tokens.",
   "license": "MIT",
   "type": "module",

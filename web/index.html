@@ -41,8 +41,8 @@
       <h1 id="titulo"><span>¿Tienes tu propio agente?</span> <em>Dale un navegador.</em></h1>
       <p class="entrada">AlfalfaBrowser conecta tu agente con Chrome por HTTP local, por terminal o por MCP. No necesita permisos de administrador, lee las páginas en pocos tokens y te pregunta antes de lo delicado.</p>
       <div class="orden-copiable">
-        <pre><code><span class="indicador">$ </span>mkdir -p ~/.local/bin &amp;&amp; curl -fLo ~/.local/bin/alfalfabrowser https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.0/alfalfabrowser-macos-arm64 &amp;&amp; chmod +x ~/.local/bin/alfalfabrowser</code></pre>
-        <button class="copiar" type="button" data-copiar="mkdir -p ~/.local/bin &amp;&amp; curl -fLo ~/.local/bin/alfalfabrowser https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.0/alfalfabrowser-macos-arm64 &amp;&amp; chmod +x ~/.local/bin/alfalfabrowser" aria-label="Copiar la orden de instalación"><svg class="icono-copiar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/></svg><svg class="hecho" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></button>
+        <pre><code><span class="indicador">$ </span>mkdir -p ~/.local/bin &amp;&amp; curl -fLo ~/.local/bin/alfalfabrowser https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.1/alfalfabrowser-macos-arm64 &amp;&amp; chmod +x ~/.local/bin/alfalfabrowser</code></pre>
+        <button class="copiar" type="button" data-copiar="mkdir -p ~/.local/bin &amp;&amp; curl -fLo ~/.local/bin/alfalfabrowser https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.1/alfalfabrowser-macos-arm64 &amp;&amp; chmod +x ~/.local/bin/alfalfabrowser" aria-label="Copiar la orden de instalación"><svg class="icono-copiar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/></svg><svg class="hecho" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></button>
       </div>
       <div class="acciones">
         <a class="boton boton-principal" href="#instalar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>Instalar 0.8.0</a>
@@ -159,7 +159,7 @@
       <h2 id="t-actuar">Actúa por referencia, y tú lo ves</h2>
       <p>Tu agente escribe, pulsa y elige opciones usando las refs del snapshot, como <code class="ref">[e56]</code>. No adivina coordenadas en una captura.</p>
       <ul>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Desde la próxima versión, un <strong>borde verde</strong> y el aviso «AlfalfaBrowser en uso» marcarán la pestaña mientras trabaja. La 0.8.0 todavía no lo trae.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Un <strong>borde verde</strong> y el aviso «AlfalfaBrowser en uso» marcan la pestaña mientras trabaja.</span></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Un <strong>cursor con forma de hoja</strong> señala dónde pulsa. Nada de eso sale en sus capturas.</span></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>El agente no escribe contraseñas: para un inicio de sesión te cede la pestaña con <code>handoff</code>.</span></li>
       </ul>
@@ -225,7 +225,7 @@
       </figure>
       <figure class="salida dialogo">
         <figcaption><a href="#confirm">$ alfalfabrowser confirm c5fb9daedc464035</a><span>captura real · macOS</span></figcaption>
-        <img class="captura-dialogo" src="assets/dialogo.webp" width="420" height="228" alt="Diálogo de macOS de AlfalfaBrowser: «Un agente de IA pide permiso para esta acción: Enviar el formulario "form-canasta" en cuymercado.cuycoders.dev con el botón "Agregar a mi canasta". Apruébala solo si la has pedido tú.» Botones Rechazar, el de por defecto, y Aprobar." loading="lazy">
+        <img class="captura-dialogo" src="assets/dialogo.webp" width="332" height="302" alt="Alerta de macOS de AlfalfaBrowser con la hoja como icono: «Un agente de IA pide permiso para esta acción. Apruébala solo si la has pedido tú.» En un recuadro, la acción: Enviar el formulario "form-canasta" en cuymercado.cuycoders.dev con el botón "Agregar a mi canasta". Botones Aprobar y Rechazar, el de por defecto." loading="lazy">
         <p class="d-pie">Si apruebas, <code>confirm</code> ejecuta la acción retenida y devuelve su resultado. Si rechazas o no contestas, no se hace nada.</p>
       </figure>
     </div>
@@ -293,7 +293,7 @@ Para registrar AlfalfaBrowser en un cliente, ejecuta alfalfabrowser setup &lt;cl
 <section class="instalar" id="instalar" aria-labelledby="t-instalar">
   <div class="envoltura">
     <h2 id="t-instalar">Instálalo en tu carpeta, sin pedir permiso a nadie</h2>
-    <p class="entrada">Descarga el ejecutable de tu plataforma desde las <a href="https://github.com/0sw2ld0/AlfalfaBrowser/releases/tag/v0.8.0">releases de GitHub</a>. No necesita Node.js.</p>
+    <p class="entrada">Descarga el ejecutable de tu plataforma desde las <a href="https://github.com/0sw2ld0/AlfalfaBrowser/releases/tag/v0.8.1">releases de GitHub</a>. No necesita Node.js.</p>
     <div class="tabla-instalar">
       <div class="pestanas" role="tablist" aria-label="Plataforma">
         <button type="button" role="tab" id="p-mac" aria-controls="i-mac" aria-selected="true">Mac con Apple Silicon</button>
@@ -304,7 +304,7 @@ Para registrar AlfalfaBrowser en un cliente, ejecuta alfalfabrowser setup &lt;cl
       </div>
       <div class="panel" role="tabpanel" id="i-mac" aria-labelledby="p-mac">
 <pre><code>mkdir -p ~/.local/bin
-curl -fLo ~/.local/bin/alfalfabrowser https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.0/alfalfabrowser-macos-arm64
+curl -fLo ~/.local/bin/alfalfabrowser https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.1/alfalfabrowser-macos-arm64
 chmod +x ~/.local/bin/alfalfabrowser
 echo 'export PATH="$HOME/.local/bin:$PATH"' &gt;&gt; ~/.zshrc &amp;&amp; source ~/.zshrc
 alfalfabrowser --version</code></pre>
@@ -313,7 +313,7 @@ alfalfabrowser --version</code></pre>
       </div>
       <div class="panel" role="tabpanel" id="i-intel" aria-labelledby="p-intel" hidden>
 <pre><code>mkdir -p ~/.local/bin
-curl -fLo ~/.local/bin/alfalfabrowser https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.0/alfalfabrowser-macos-x64
+curl -fLo ~/.local/bin/alfalfabrowser https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.1/alfalfabrowser-macos-x64
 chmod +x ~/.local/bin/alfalfabrowser
 echo 'export PATH="$HOME/.local/bin:$PATH"' &gt;&gt; ~/.zshrc &amp;&amp; source ~/.zshrc
 alfalfabrowser --version</code></pre>
@@ -322,7 +322,7 @@ alfalfabrowser --version</code></pre>
       </div>
       <div class="panel" role="tabpanel" id="i-linux" aria-labelledby="p-linux" hidden>
 <pre><code>mkdir -p ~/.local/bin
-curl -fLo ~/.local/bin/alfalfabrowser https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.0/alfalfabrowser-linux-x64
+curl -fLo ~/.local/bin/alfalfabrowser https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.1/alfalfabrowser-linux-x64
 chmod +x ~/.local/bin/alfalfabrowser
 alfalfabrowser --version</code></pre>
         <button class="copiar" type="button" aria-label="Copiar las órdenes"><svg class="icono-copiar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/></svg><svg class="hecho" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></button>
@@ -332,18 +332,18 @@ alfalfabrowser --version</code></pre>
 <pre><code>$dir = "$env:LOCALAPPDATA\Programs\alfalfabrowser"
 New-Item -ItemType Directory -Force -Path $dir | Out-Null
 $ProgressPreference = 'SilentlyContinue'
-Invoke-WebRequest -Uri https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.0/alfalfabrowser-windows-x64.exe -OutFile "$dir\alfalfabrowser.exe"
+Invoke-WebRequest -Uri https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.1/alfalfabrowser-windows-x64.exe -OutFile "$dir\alfalfabrowser.exe"
 [Environment]::SetEnvironmentVariable("Path", [Environment]::GetEnvironmentVariable("Path", "User") + ";$dir", "User")</code></pre>
         <button class="copiar" type="button" aria-label="Copiar las órdenes"><svg class="icono-copiar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/></svg><svg class="hecho" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></button>
         <p class="pie-panel">PowerShell, en tu carpeta de usuario y sin administrador. Nadie lo ha usado todavía de verdad en Windows: si lo pruebas, <a href="https://github.com/0sw2ld0/AlfalfaBrowser#qué-probar-en-windows">cuéntanos cómo fue</a>.</p>
       </div>
       <div class="panel" role="tabpanel" id="i-npm" aria-labelledby="p-npm" hidden>
-<pre><code>npm install -g https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.0/alfalfabrowser-0.8.0.tgz</code></pre>
+<pre><code>npm install -g https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.1/alfalfabrowser-0.8.1.tgz</code></pre>
         <button class="copiar" type="button" aria-label="Copiar la orden"><svg class="icono-copiar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/></svg><svg class="hecho" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></button>
         <p class="pie-panel">Necesita Node.js 20 o superior. Si Node está instalado para todo el sistema, npm puede pedir <code>sudo</code>.</p>
       </div>
     </div>
-    <p class="estado">Versión 0.8.0, de prueba. Todavía no está en npm. El uso real solo se ha probado en macOS; en Linux y Windows pasan las pruebas automáticas, que usan un aprobador simulado. La guía completa está en el <a href="https://github.com/0sw2ld0/AlfalfaBrowser#readme">README</a>.</p>
+    <p class="estado">Versión 0.8.1, de prueba. Todavía no está en npm. El uso real solo se ha probado en macOS; en Linux y Windows pasan las pruebas automáticas, que usan un aprobador simulado. La guía completa está en el <a href="https://github.com/0sw2ld0/AlfalfaBrowser#readme">README</a>.</p>
   </div>
 </section>
 

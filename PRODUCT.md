@@ -26,11 +26,11 @@ AlfalfaBrowser lets an AI agent drive a Chrome-engine browser (Chrome, Edge, Bra
 - No administrator permission: one executable in a user folder (`~/.local/bin`, `%LOCALAPPDATA%\Programs`), no `sudo`, no browser extension, uses the browser already installed with its own isolated profile. Approvals use the normal system dialog (`osascript` on macOS).
 - The person approves what matters: form submits, purchases, uploads, downloads and JavaScript wait for a yes in a system dialog.
 - Few tokens: compact accessibility snapshot with refs (`e5`), `snapshot --diff`, `find`.
-- Visible (border and notice only from the next release; 0.8.0 ships the leaf cursor alone): a green border and the notice «AlfalfaBrowser en uso» mark the tab while the agent works, and a leaf cursor (from AlfalfaDesktop) shows where it acts; none of it appears in the tool's screenshots.
+- Visible: a green border and the notice «AlfalfaBrowser en uso» mark the tab while the agent works, and a leaf cursor (from AlfalfaDesktop) shows where it acts; none of it appears in the tool's screenshots.
 
 ## Operating Context
 
-- Version 0.8.0, pre-release, not on npm. Install from GitHub Releases (binaries for macOS arm64/x64, Linux x64/arm64, Windows x64, plus a `.tgz`).
+- Version 0.8.1, pre-release, not on npm. Install from GitHub Releases (binaries for macOS arm64/x64, Linux x64/arm64, Windows x64, plus a `.tgz`).
 - Real use tested only on macOS. Windows and Linux pass automated tests only; nobody has used it for real on Windows. Copilot integration is untested.
 - Detection of risky actions is a heuristic: a button outside a form that does not look like a purchase is clicked without asking.
 - `npm -g` can need `sudo` when Node is installed system-wide; a binary downloaded with a browser is blocked by Gatekeeper on macOS, `curl` is not.

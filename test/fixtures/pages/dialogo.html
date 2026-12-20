@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>Evolución</title>
+  </head>
+  <body>
+    <button type="button" id="abrir" onclick="evolucion.show(); document.title = 'Evolución'">Abrir evolución</button>
+    <dialog id="evolucion" open onclose="document.title = 'Cerrado: ' + this.returnValue">
+      <form method="dialog" aria-label="Evolución">
+        <label>Nota <input name="nota" /></label>
+        <button value="cerrar">Cerrar</button>
+        <button value="guardar" formmethod="post" formaction="/welcome">Guardar en el servidor</button>
+      </form>
+    </dialog>
+    <form method="post" action="/welcome" aria-label="Boletín">
+      <label>Correo del boletín <input name="correo" /></label>
+      <button>Suscribirse</button>
+    </form>
+  </body>
+</html>
