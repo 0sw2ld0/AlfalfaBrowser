@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "web/index.html"
+        ],
+        "createdAt": "2026-12-20T18:52:57.763Z",
+        "reason": "Claude: la tabla de instalación ya separa pestañas y paneles con su propio relleno, y la lista de la familia usa filetes como separadores, no cajas"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "web/en/index.html"
+        ],
+        "createdAt": "2026-12-20T18:52:57.778Z",
+        "reason": "Claude: la tabla de instalación ya separa pestañas y paneles con su propio relleno, y la lista de la familia usa filetes como separadores, no cajas"
+      }
+    ]
+  }
+}
