@@ -104,4 +104,25 @@
   } else {
     document.querySelectorAll('.salida').forEach(p => p.classList.add('visto'))
   }
+  // Video: cada capítulo salta a su parte y se marca el que está sonando.
+  const video = document.querySelector('.salida.video video')
+  const capitulos = [...document.querySelectorAll('.capitulos button')]
+  if (video && capitulos.length) {
+    const marcarCapitulo = () => {
+      let actual = capitulos[0]
+      for (const b of capitulos) if (video.currentTime + 0.05 >= Number(b.dataset.t)) actual = b
+      for (const b of capitulos) b.setAttribute('aria-current', String(b === actual && video.currentTime > 0))
+    }
+    for (const b of capitulos) {
+      b.addEventListener('click', () => {
+        const t = Number(b.dataset.t)
+        // Con preload="none" el video aún no sabe su duración: se salta en cuanto la sepa.
+        if (video.readyState >= 1) video.currentTime = t
+        else video.addEventListener('loadedmetadata', () => { video.currentTime = t; marcarCapitulo() }, {once: true})
+        video.play().catch(() => {})
+        marcarCapitulo()
+      })
+    }
+    video.addEventListener('timeupdate', marcarCapitulo)
+  }
 })()

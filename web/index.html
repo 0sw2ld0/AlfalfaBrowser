@@ -25,6 +25,7 @@
   <div class="envoltura">
     <a class="marca" href="./" aria-label="AlfalfaBrowser, inicio"><img src="assets/hoja.svg" alt="" width="30" height="30">AlfalfaBrowser</a>
     <nav class="nav" aria-label="Principal">
+      <a class="nav-texto" href="#video">Video</a>
       <a class="nav-texto" href="#instalar">Instalar</a>
       <a class="nav-texto" href="https://github.com/0sw2ld0/AlfalfaBrowser#readme">Documentación</a>
       <a href="en/" hreflang="en" lang="en">English</a>
@@ -45,7 +46,7 @@
         <button class="copiar" type="button" data-copiar="mkdir -p ~/.local/bin &amp;&amp; curl -fLo ~/.local/bin/alfalfabrowser https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.1/alfalfabrowser-macos-arm64 &amp;&amp; chmod +x ~/.local/bin/alfalfabrowser" aria-label="Copiar la orden de instalación"><svg class="icono-copiar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/></svg><svg class="hecho" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></button>
       </div>
       <div class="acciones">
-        <a class="boton boton-principal" href="#instalar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>Instalar 0.8.0</a>
+        <a class="boton boton-principal" href="#instalar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>Instalar 0.8.1</a>
         <a class="boton boton-segundo" href="https://github.com/0sw2ld0/AlfalfaBrowser">Ver el código</a>
       </div>
       <p class="nota">Orden para un Mac con Apple Silicon; las demás plataformas están <a href="#instalar">más abajo</a>. Versión de prueba: el uso real solo se ha probado en macOS.</p>
@@ -71,6 +72,37 @@
   </div>
 </section>
 
+<section class="demo" id="video" aria-labelledby="t-video">
+  <div class="envoltura">
+    <div class="texto">
+      <h2 id="t-video">Míralo en 43 segundos</h2>
+      <p>Un agente real usa AlfalfaBrowser en CuyMercado: lee la página, abre un producto y, antes de añadirlo a la canasta, te pide permiso. Arriba, la terminal del agente; abajo, el navegador.</p>
+      <nav class="capitulos" aria-label="Capítulos">
+        <ol>
+          <li><button type="button" data-t="0"><span class="tiempo">0:00</span><span>Dale un navegador</span></button></li>
+          <li><button type="button" data-t="5.1"><span class="tiempo">0:05</span><span>Sin permisos de admin</span></button></li>
+          <li><button type="button" data-t="14.5"><span class="tiempo">0:14</span><span>Lee en pocos tokens</span></button></li>
+          <li><button type="button" data-t="19.2"><span class="tiempo">0:19</span><span>Actúa por referencia</span></button></li>
+          <li><button type="button" data-t="22.3"><span class="tiempo">0:22</span><span>Tú apruebas</span></button></li>
+          <li><button type="button" data-t="25.4"><span class="tiempo">0:25</span><span>O lo desactivas tú</span></button></li>
+          <li><button type="button" data-t="30.6"><span class="tiempo">0:30</span><span>O con tu propio Chrome</span></button></li>
+          <li><button type="button" data-t="34.4"><span class="tiempo">0:34</span><span>Para tu agente</span></button></li>
+        </ol>
+      </nav>
+      <details class="transcripcion">
+        <summary>Transcripción</summary>
+        <p>¿Tienes tu propio agente o tu propio harness? Dale un navegador de verdad. Mira esto.</p><p>Es un solo archivo en tu carpeta de usuario. Sin sudo ni extensiones: usa Chrome, Edge, Brave, Arc o Chromium, con un perfil aparte.</p><p>Tu agente lee la página en pocos tokens, y cada elemento trae su referencia.</p><p>Pulsa por referencia, y abre justo lo que pediste.</p><p>Antes de enviar o comprar, te pregunta a ti.</p><p>¿Prefieres que no te pregunte? Lo desactivas en su configuración, acción por acción.</p><p>¿Necesitas tus sesiones? Conéctalo a un Chrome que abras tú.</p><p>Funciona por MCP, por terminal o por HTTP local. AlfalfaBrowser. Gratis y de código abierto.</p>
+      </details>
+    </div>
+    <figure class="salida video">
+      <figcaption><span>CuyMercado</span><span>grabación real · con voz</span></figcaption>
+      <video controls playsinline preload="none" width="1080" height="1920" poster="assets/demo-poster.webp" aria-label="Video de demostración de AlfalfaBrowser, con voz y subtítulos en español">
+        <source src="assets/demo.mp4" type="video/mp4">
+      </video>
+    </figure>
+  </div>
+</section>
+
 <section class="orden" id="start" aria-labelledby="t-start">
   <div class="envoltura">
     <p class="termino"><a href="#start"><code>start</code></a></p>
@@ -80,7 +112,7 @@
       <div class="camino">
         <div><svg viewBox="0 0 24 24" fill="none" stroke="#6fbf73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Se instala en <code>~/.local/bin</code>, sin <code>sudo</code>.</span></div>
         <div><svg viewBox="0 0 24 24" fill="none" stroke="#6fbf73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>No instala extensiones en tu navegador.</span></div>
-        <div><svg viewBox="0 0 24 24" fill="none" stroke="#6fbf73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Usa el Chrome, Edge o Brave que ya tienes, con un perfil propio, aparte del tuyo.</span></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="#6fbf73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Usa el Chrome, Edge, Brave, Arc o Chromium que ya tienes, con un perfil propio, aparte del tuyo.</span></div>
         <div><svg viewBox="0 0 24 24" fill="none" stroke="#6fbf73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Las aprobaciones salen en el diálogo normal del sistema.</span></div>
       </div>
       <p class="aparte">Si lo instalas con <code>npm -g</code> y Node está instalado para todo el sistema, npm sí puede pedir <code>sudo</code>. Por eso recomendamos el ejecutable.</p>

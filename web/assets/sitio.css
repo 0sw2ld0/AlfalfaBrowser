@@ -195,6 +195,34 @@ p { margin: 0; text-wrap: pretty; }
 .panel .pie-panel { padding: 0 20px 16px; font-size: 14px; color: var(--texto-3); }
 .instalar .estado { margin-top: 24px; max-width: 70ch; font-size: 15px; color: var(--texto-3); }
 
+/* Video: la grabación real, con capítulos que saltan a cada parte */
+.demo { padding: clamp(64px, 8vw, 112px) 0; border-top: 1px solid var(--borde); }
+.demo .envoltura { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 360px); grid-template-areas: "titulo video" "entrada video" "capitulos video" "transcripcion video" ". video"; grid-template-rows: auto auto auto auto 1fr; column-gap: clamp(36px, 6vw, 96px); align-items: start; }
+.demo .texto { display: contents; }
+.demo h2 { grid-area: titulo; }
+.demo .texto > p { grid-area: entrada; }
+.demo .capitulos { grid-area: capitulos; }
+.demo .transcripcion { grid-area: transcripcion; }
+.demo .salida.video { grid-area: video; }
+.demo h2 { font-size: clamp(30px, 3.2vw, 44px); }
+.demo .texto > p { margin-top: 20px; color: var(--texto-2); max-width: 52ch; }
+.capitulos ol { list-style: none; margin: 26px 0 0; padding: 0; max-width: 460px; border-top: 1px solid var(--borde); }
+.capitulos li { border-bottom: 1px solid var(--borde); }
+.capitulos button { width: 100%; display: grid; grid-template-columns: 6ch 1fr; gap: 12px; align-items: baseline; padding: 11px 10px; background: none; border: 0; border-radius: 8px; color: var(--texto-2); font: 16px/1.35 var(--cuerpo); text-align: left; cursor: pointer; transition: background-color 0.18s, color 0.18s; }
+.capitulos .tiempo { font: 14px/1 var(--mono); color: var(--texto-3); font-variant-numeric: tabular-nums; }
+.capitulos button:hover { background: var(--tarjeta); color: var(--texto); }
+.capitulos button[aria-current="true"] { color: var(--texto); }
+.capitulos button[aria-current="true"] .tiempo { color: var(--alfalfa-claro); }
+.transcripcion { margin-top: 22px; max-width: 52ch; font-size: 15px; color: var(--texto-2); }
+.transcripcion summary { cursor: pointer; color: var(--alfalfa-claro); width: fit-content; }
+.transcripcion summary:hover { color: var(--texto); }
+.transcripcion p { margin-top: 10px; }
+.salida.video video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; background: var(--fondo); }
+@media (max-width: 960px) {
+  .demo .envoltura { grid-template-columns: minmax(0, 1fr); grid-template-areas: "titulo" "entrada" "video" "capitulos" "transcripcion"; grid-template-rows: none; }
+  .salida.video { width: min(100%, 360px); justify-self: center; margin-top: 28px; }
+}
+
 /* Familia y pie */
 .familia { padding: clamp(56px, 7vw, 88px) 0; border-top: 1px solid var(--borde); }
 .familia h2 { font-size: clamp(26px, 2.8vw, 36px); }
