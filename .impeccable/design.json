@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-20T18:59:50+00:00",
+  "title": "Design System: AlfalfaBrowser",
+  "extensions": {
+    "colorMeta": {
+      "carbon": {
+        "role": "neutral",
+        "displayName": "Carbon",
+        "canonical": "oklch(22.6% 0.004 107)",
+        "cssVar": "--fondo",
+        "tonalRamp": [
+          "oklch(15% 0.002 107)",
+          "oklch(26% 0.003 107)",
+          "oklch(38% 0.003 107)",
+          "oklch(49% 0.003 107)",
+          "oklch(61% 0.004 107)",
+          "oklch(72% 0.003 107)",
+          "oklch(84% 0.003 107)",
+          "oklch(95% 0.002 107)"
+        ]
+      },
+      "carbon-raised": {
+        "role": "neutral",
+        "displayName": "Carbon Raised",
+        "canonical": "oklch(25.5% 0.004 107)",
+        "cssVar": "--fondo-2",
+        "tonalRamp": [
+          "oklch(15% 0.002 107)",
+          "oklch(26% 0.002 107)",
+          "oklch(38% 0.003 107)",
+          "oklch(49% 0.003 107)",
+          "oklch(61% 0.004 107)",
+          "oklch(72% 0.003 107)",
+          "oklch(84% 0.003 107)",
+          "oklch(95% 0.002 107)"
+        ]
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Card",
+        "canonical": "oklch(29.6% 0.005 107)",
+        "cssVar": "--tarjeta",
+        "tonalRamp": [
+          "oklch(15% 0.003 107)",
+          "oklch(26% 0.004 107)",
+          "oklch(38% 0.004 107)",
+          "oklch(49% 0.005 107)",
+          "oklch(61% 0.005 107)",
+          "oklch(72% 0.005 107)",
+          "oklch(84% 0.004 107)",
+          "oklch(95% 0.003 107)"
+        ]
+      },
+      "window-bar": {
+        "role": "neutral",
+        "displayName": "Window Bar",
+        "canonical": "oklch(23.9% 0.004 107)",
+        "cssVar": "--barra",
+        "tonalRamp": [
+          "oklch(15% 0.002 107)",
+          "oklch(26% 0.002 107)",
+          "oklch(38% 0.003 107)",
+          "oklch(49% 0.003 107)",
+          "oklch(61% 0.004 107)",
+          "oklch(72% 0.003 107)",
+          "oklch(84% 0.003 107)",
+          "oklch(95% 0.002 107)"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(32.8% 0.005 107)",
+        "cssVar": "--borde",
+        "tonalRamp": [
+          "oklch(15% 0.003 107)",
+          "oklch(26% 0.003 107)",
+          "oklch(38% 0.004 107)",
+          "oklch(49% 0.005 107)",
+          "oklch(61% 0.005 107)",
+          "oklch(72% 0.005 107)",
+          "oklch(84% 0.004 107)",
+          "oklch(95% 0.003 107)"
+        ]
+      },
+      "hairline-strong": {
+        "role": "neutral",
+        "displayName": "Hairline Strong",
+        "canonical": "oklch(38.6% 0.008 98)",
+        "cssVar": "--borde-2",
+        "tonalRamp": [
+          "oklch(15% 0.005 98)",
+          "oklch(26% 0.006 98)",
+          "oklch(38% 0.007 98)",
+          "oklch(49% 0.007 98)",
+          "oklch(61% 0.008 98)",
+          "oklch(72% 0.007 98)",
+          "oklch(84% 0.006 98)",
+          "oklch(95% 0.005 98)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(92.5% 0.007 89)",
+        "cssVar": "--texto",
+        "tonalRamp": [
+          "oklch(15% 0.004 89)",
+          "oklch(26% 0.005 89)",
+          "oklch(38% 0.005 89)",
+          "oklch(49% 0.006 89)",
+          "oklch(61% 0.007 89)",
+          "oklch(72% 0.006 89)",
+          "oklch(84% 0.005 89)",
+          "oklch(95% 0.005 89)"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Ink Muted",
+        "canonical": "oklch(76.7% 0.009 92)",
+        "cssVar": "--texto-2",
+        "tonalRamp": [
+          "oklch(15% 0.005 92)",
+          "oklch(26% 0.006 92)",
+          "oklch(38% 0.007 92)",
+          "oklch(49% 0.008 92)",
+          "oklch(61% 0.009 92)",
+          "oklch(72% 0.008 92)",
+          "oklch(84% 0.007 92)",
+          "oklch(95% 0.006 92)"
+        ]
+      },
+      "ink-faint": {
+        "role": "neutral",
+        "displayName": "Ink Faint",
+        "canonical": "oklch(64.0% 0.009 92)",
+        "cssVar": "--texto-3",
+        "tonalRamp": [
+          "oklch(15% 0.005 92)",
+          "oklch(26% 0.006 92)",
+          "oklch(38% 0.007 92)",
+          "oklch(49% 0.008 92)",
+          "oklch(61% 0.009 92)",
+          "oklch(72% 0.008 92)",
+          "oklch(84% 0.007 92)",
+          "oklch(95% 0.006 92)"
+        ]
+      },
+      "alfalfa": {
+        "role": "primary",
+        "displayName": "Alfalfa Green",
+        "canonical": "oklch(73.4% 0.134 145)",
+        "cssVar": "--alfalfa",
+        "tonalRamp": [
+          "oklch(15% 0.073 145)",
+          "oklch(26% 0.089 145)",
+          "oklch(38% 0.104 145)",
+          "oklch(49% 0.119 145)",
+          "oklch(61% 0.133 145)",
+          "oklch(72% 0.117 145)",
+          "oklch(84% 0.102 145)",
+          "oklch(95% 0.087 145)"
+        ]
+      },
+      "alfalfa-light": {
+        "role": "primary",
+        "displayName": "Alfalfa Light",
+        "canonical": "oklch(79.7% 0.112 144)",
+        "cssVar": "--alfalfa-claro",
+        "tonalRamp": [
+          "oklch(15% 0.062 144)",
+          "oklch(26% 0.074 144)",
+          "oklch(38% 0.087 144)",
+          "oklch(49% 0.100 144)",
+          "oklch(61% 0.111 144)",
+          "oklch(72% 0.098 144)",
+          "oklch(84% 0.086 144)",
+          "oklch(95% 0.073 144)"
+        ]
+      },
+      "field-ink": {
+        "role": "primary",
+        "displayName": "Field Ink",
+        "canonical": "oklch(22.8% 0.039 140)",
+        "cssVar": "--campo-tinta",
+        "tonalRamp": [
+          "oklch(15% 0.022 140)",
+          "oklch(26% 0.026 140)",
+          "oklch(38% 0.031 140)",
+          "oklch(49% 0.035 140)",
+          "oklch(61% 0.039 140)",
+          "oklch(72% 0.035 140)",
+          "oklch(84% 0.030 140)",
+          "oklch(95% 0.026 140)"
+        ]
+      },
+      "amber": {
+        "role": "secondary",
+        "displayName": "Approval Amber",
+        "canonical": "oklch(79.0% 0.141 84)",
+        "cssVar": "--aviso",
+        "tonalRamp": [
+          "oklch(15% 0.077 84)",
+          "oklch(26% 0.094 84)",
+          "oklch(38% 0.110 84)",
+          "oklch(49% 0.126 84)",
+          "oklch(61% 0.140 84)",
+          "oklch(72% 0.124 84)",
+          "oklch(84% 0.108 84)",
+          "oklch(95% 0.092 84)"
+        ]
+      },
+      "string-blue": {
+        "role": "tertiary",
+        "displayName": "String Blue",
+        "canonical": "oklch(72.6% 0.117 260)",
+        "cssVar": "--enlace",
+        "tonalRamp": [
+          "oklch(15% 0.064 260)",
+          "oklch(26% 0.078 260)",
+          "oklch(38% 0.091 260)",
+          "oklch(49% 0.105 260)",
+          "oklch(61% 0.116 260)",
+          "oklch(72% 0.103 260)",
+          "oklch(84% 0.090 260)",
+          "oklch(95% 0.076 260)"
+        ]
+      },
+      "amber-wash": {
+        "role": "secondary",
+        "displayName": "Amber Wash",
+        "cssVar": "--aviso-fondo",
+        "tonalRamp": [
+          "oklch(15% 0.077 84)",
+          "oklch(26% 0.094 84)",
+          "oklch(38% 0.110 84)",
+          "oklch(49% 0.126 84)",
+          "oklch(61% 0.140 84)",
+          "oklch(72% 0.124 84)",
+          "oklch(84% 0.108 84)",
+          "oklch(95% 0.092 84)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline only; second line in Alfalfa Green."
+      },
+      "headline-lg": {
+        "displayName": "Headline Large",
+        "purpose": "Install section heading, max 16ch."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Each command section heading."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Family band links."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Hero sentence and section intros, 46 to 60ch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading text, 17px (16px under 560px), 46 to 48ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Nav links (400 15px), buttons (600 16px), tabs (500 14px)."
+      },
+      "mono-command": {
+        "displayName": "Mono Command",
+        "purpose": "Command names and prompts: help window, command column, copy command."
+      },
+      "mono-output": {
+        "displayName": "Mono Output",
+        "purpose": "Real CLI output in output blocks and install panels."
+      },
+      "mono-caption": {
+        "displayName": "Mono Caption",
+        "purpose": "Output caption bars and the help window title."
+      }
+    },
+    "shadows": [
+      {
+        "name": "window-lift",
+        "value": "0 30px 70px -28px rgb(0 0 0 / 0.75), 0 2px 8px rgb(0 0 0 / 0.25)",
+        "purpose": "The help window only; everything else is flat."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-house",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "cssVar": "--curva",
+        "purpose": "Button press, help-row arrow slide, caption sweep."
+      },
+      {
+        "name": "hover-fast",
+        "value": "0.18s to 0.2s",
+        "purpose": "Colour and background transitions on rows, links, buttons."
+      },
+      {
+        "name": "output-write",
+        "value": "steps(lines) over min(1100ms, 260ms + 55ms × lines)",
+        "purpose": "Output reveals line by line once, on entering view; only under prefers-reduced-motion: no-preference, skipped with ?quieto."
+      },
+      {
+        "name": "caption-sweep",
+        "value": "1.2s ease-house",
+        "purpose": "A 1px green (amber on waiting blocks) rule sweeps under the caption once, then fades."
+      },
+      {
+        "name": "header-border",
+        "value": "0.3s",
+        "purpose": "Header hairline appears after 8px of scroll."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "no-command-column",
+        "value": "1120px"
+      },
+      {
+        "name": "stack",
+        "value": "960px"
+      },
+      {
+        "name": "compact",
+        "value": "560px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one primary action per view: install or download.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3v12m0 0l-5-5m5 5l5-5M4 19h16\"/></svg>Instalar 0.8.0</a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; gap: 9px; font: 600 16px/1 var(--cuerpo, system-ui, sans-serif); padding: 14px 20px; border-radius: 10px; text-decoration: none; border: 1px solid transparent; cursor: pointer; transition: background-color 0.2s, border-color 0.2s, color 0.2s, transform 0.2s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn:focus-visible { outline: 2px solid #6fbf73; outline-offset: 3px; } .ds-btn-primary { background: #6fbf73; color: #12210f; } .ds-btn-primary:hover { background: #8fd08f; color: #12210f; } .ds-btn-primary:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Outlined companion to the primary action.",
+      "html": "<a class=\"ds-btn ds-btn-secondary\" href=\"#\">Ver el código</a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; gap: 9px; font: 600 16px/1 var(--cuerpo, system-ui, sans-serif); padding: 14px 20px; border-radius: 10px; text-decoration: none; border: 1px solid transparent; cursor: pointer; transition: background-color 0.2s, border-color 0.2s, color 0.2s, transform 0.2s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn:focus-visible { outline: 2px solid #6fbf73; outline-offset: 3px; } .ds-btn-secondary { background: transparent; color: #e8e6e1; border-color: #45443f; } .ds-btn-secondary:hover { background: #2d2d2a; color: #e8e6e1; }"
+    },
+    {
+      "name": "Copy Command",
+      "kind": "input",
+      "refersTo": "copy-command",
+      "description": "One-line install command with an unselectable prompt and a copy button.",
+      "html": "<div class=\"ds-copy-command\"><pre><code><span class=\"ds-prompt\">$ </span>curl -fLo ~/.local/bin/alfalfabrowser …</code></pre><button class=\"ds-copy\" type=\"button\" aria-label=\"Copiar\"><svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"9\" y=\"9\" width=\"12\" height=\"12\" rx=\"2\"/><path d=\"M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1\"/></svg></button></div>",
+      "css": ".ds-copy-command { display: flex; align-items: center; gap: 4px; max-width: 640px; background: #232321; border: 1px solid #353532; border-radius: 12px; padding: 6px 6px 6px 18px; } .ds-copy-command pre { margin: 0; flex: 1; overflow-x: auto; font: 14px/1.6 'JetBrains Mono', ui-monospace, Menlo, monospace; padding: 8px 0; color: #e8e6e1; } .ds-prompt { color: #8e8c86; user-select: none; } .ds-copy { flex: none; width: 38px; height: 38px; display: grid; place-items: center; border-radius: 8px; border: 1px solid #45443f; background: #2d2d2a; color: #b5b3ad; cursor: pointer; transition: color 0.2s, border-color 0.2s; } .ds-copy:hover { color: #e8e6e1; border-color: #8e8c86; } .ds-copy:focus-visible { outline: 2px solid #6fbf73; outline-offset: 3px; }"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Plain text links with a soft hover fill, plus an outlined GitHub link.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\">Instalar</a><a href=\"#\">Documentación</a><a href=\"#\">English</a><a class=\"ds-nav-gh\" href=\"#\">GitHub</a></nav>",
+      "css": ".ds-nav { display: flex; gap: 6px; align-items: center; padding: 12px; background: rgb(28 28 26 / 0.88); } .ds-nav a { color: #b5b3ad; text-decoration: none; font: 400 15px/1.6 -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; padding: 7px 11px; border-radius: 8px; } .ds-nav a:hover { color: #e8e6e1; background: #2d2d2a; } .ds-nav a:focus-visible { outline: 2px solid #6fbf73; outline-offset: 3px; } .ds-nav .ds-nav-gh { color: #e8e6e1; border: 1px solid #45443f; }"
+    },
+    {
+      "name": "Help Window",
+      "kind": "custom",
+      "refersTo": "help-window",
+      "description": "Signature: the command's --help as the site index; rows jump to their section and highlight while it is read.",
+      "html": "<nav class=\"ds-help\"><div class=\"ds-help-bar\"><i></i><i></i><i></i><span>$ alfalfabrowser --help</span></div><div class=\"ds-help-body\"><p class=\"ds-help-title\">Commands:</p><ol><li><a href=\"#\" class=\"ds-current\"><span class=\"ds-cmd\">start</span><span>Abre tu Chrome con un perfil aparte</span><svg class=\"ds-flecha\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14m-6-6l6 6-6 6\"/></svg></a></li><li><a href=\"#\"><span class=\"ds-cmd\">snapshot</span><span>Devuelve la página en texto compacto</span><svg class=\"ds-flecha\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14m-6-6l6 6-6 6\"/></svg></a></li><li><a href=\"#\"><span class=\"ds-cmd\">click &lt;ref&gt;</span><span>Pulsa un elemento por su ref</span><svg class=\"ds-flecha\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14m-6-6l6 6-6 6\"/></svg></a></li></ol></div></nav>",
+      "css": ".ds-help { background: #232321; border: 1px solid #353532; border-radius: 16px; overflow: hidden; box-shadow: 0 30px 70px -28px rgb(0 0 0 / 0.75), 0 2px 8px rgb(0 0 0 / 0.25); max-width: 520px; } .ds-help-bar { display: flex; align-items: center; gap: 8px; height: 42px; padding: 0 16px; background: #1f1f1d; border-bottom: 1px solid #353532; } .ds-help-bar i { width: 11px; height: 11px; border-radius: 50%; background: #4a4945; } .ds-help-bar span { margin-left: 10px; font: 13px/1 'JetBrains Mono', ui-monospace, monospace; color: #8e8c86; } .ds-help-body { padding: 18px 10px 14px; font: 14.5px/1.6 'JetBrains Mono', ui-monospace, monospace; } .ds-help-title { margin: 0; padding: 4px 12px 6px; color: #8e8c86; } .ds-help ol { list-style: none; margin: 0; padding: 0; } .ds-help li a { display: grid; grid-template-columns: 19ch 1fr auto; gap: 12px; align-items: baseline; padding: 9px 12px; border-radius: 9px; text-decoration: none; color: #b5b3ad; transition: background-color 0.18s, color 0.18s; } .ds-cmd { color: #8fd08f; white-space: nowrap; } .ds-flecha { align-self: center; color: #8e8c86; opacity: 0; transform: translateX(-4px); transition: opacity 0.2s, transform 0.25s cubic-bezier(0.16, 1, 0.3, 1); } .ds-help li a:hover, .ds-help li a:focus-visible, .ds-help li a.ds-current { background: #2d2d2a; color: #e8e6e1; outline: none; } .ds-help li a:hover .ds-flecha, .ds-help li a:focus-visible .ds-flecha, .ds-help li a.ds-current .ds-flecha { opacity: 1; transform: none; }"
+    },
+    {
+      "name": "Output Block",
+      "kind": "card",
+      "refersTo": "output-block",
+      "description": "Signature: real CLI output with a caption naming the command and its provenance.",
+      "html": "<figure class=\"ds-output\"><figcaption><a href=\"#\">$ alfalfabrowser start</a><span>salida real · 0.8.0</span></figcaption><pre><code><span class=\"ds-p\">$ </span><span class=\"ds-o\">alfalfabrowser start</span>\n<span class=\"ds-k\">running:</span> true\n<span class=\"ds-k\">browser:</span> Google Chrome\n- button <span class=\"ds-r\">[e14]</span> <span class=\"ds-s\">\"Preguntar\"</span></code></pre></figure>",
+      "css": ".ds-output { margin: 0; background: #232321; border: 1px solid #353532; border-radius: 14px; overflow: hidden; max-width: 560px; } .ds-output figcaption { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 12px; padding: 11px 16px; border-bottom: 1px solid #353532; font: 12.5px/1.3 'JetBrains Mono', ui-monospace, monospace; color: #8e8c86; } .ds-output figcaption a { color: #8fd08f; text-decoration: none; font-size: 13.5px; } .ds-output figcaption a:hover { color: #e8e6e1; } .ds-output figcaption a:focus-visible { outline: 2px solid #6fbf73; outline-offset: 3px; } .ds-output pre { margin: 0; padding: 16px 18px 18px; white-space: pre-wrap; font: 13.5px/1.7 'JetBrains Mono', ui-monospace, monospace; color: #b5b3ad; } .ds-p, .ds-k { color: #8e8c86; } .ds-p { user-select: none; } .ds-o { color: #e8e6e1; } .ds-r { color: #8fd08f; } .ds-s { color: #7ba7f0; }"
+    },
+    {
+      "name": "Output Block, waiting for approval",
+      "kind": "card",
+      "refersTo": "output-block-waiting",
+      "description": "Amber variant for an action held until the person approves it.",
+      "html": "<figure class=\"ds-output ds-waiting\"><figcaption><a href=\"#\">$ alfalfabrowser click e14</a><span>salida real · 0.8.0</span></figcaption><pre><code><span class=\"ds-w\">Error [CONFIRMATION_REQUIRED]:</span> Enviar el formulario…</code></pre></figure>",
+      "css": ".ds-output { margin: 0; background: #232321; border: 1px solid #353532; border-radius: 14px; overflow: hidden; max-width: 560px; } .ds-output figcaption { display: flex; justify-content: space-between; gap: 4px 12px; padding: 11px 16px; border-bottom: 1px solid #353532; font: 12.5px/1.3 'JetBrains Mono', ui-monospace, monospace; } .ds-output pre { margin: 0; padding: 16px 18px 18px; white-space: pre-wrap; font: 13.5px/1.7 'JetBrains Mono', ui-monospace, monospace; color: #b5b3ad; } .ds-waiting { border-color: rgb(229 178 62 / 0.45); background: linear-gradient(rgb(229 178 62 / 0.09), rgb(229 178 62 / 0.09)), #232321; } .ds-waiting figcaption { border-bottom-color: rgb(229 178 62 / 0.3); color: #e5b23e; } .ds-waiting figcaption a { color: #e5b23e; text-decoration: none; font-size: 13.5px; } .ds-waiting figcaption a:hover { color: #e8e6e1; } .ds-w { color: #e5b23e; }"
+    },
+    {
+      "name": "Ref Chip",
+      "kind": "chip",
+      "refersTo": "ref-chip",
+      "description": "Inline snapshot ref in running prose.",
+      "html": "<p class=\"ds-ref-text\">Pulsa por ref, como <code class=\"ds-ref\">[e14]</code>.</p>",
+      "css": ".ds-ref-text { color: #b5b3ad; font: 17px/1.6 -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; } .ds-ref { font: 0.88em 'JetBrains Mono', ui-monospace, monospace; color: #8fd08f; background: rgb(111 191 115 / 0.09); border: 1px solid rgb(111 191 115 / 0.28); border-radius: 6px; padding: 0.08em 0.38em; }"
+    },
+    {
+      "name": "Install Tabs",
+      "kind": "nav",
+      "refersTo": "install-tab",
+      "description": "Per-platform install commands; selected tab gets a green underline.",
+      "html": "<div class=\"ds-tabs\"><div class=\"ds-tablist\" role=\"tablist\"><button role=\"tab\" aria-selected=\"true\">macOS</button><button role=\"tab\" aria-selected=\"false\">Linux</button><button role=\"tab\" aria-selected=\"false\">Windows</button><button role=\"tab\" aria-selected=\"false\">npm</button></div><pre><code>curl -fLo ~/.local/bin/alfalfabrowser …</code></pre></div>",
+      "css": ".ds-tabs { border: 1px solid #353532; border-radius: 14px; background: #232321; overflow: hidden; max-width: 600px; } .ds-tablist { display: flex; border-bottom: 1px solid #353532; } .ds-tablist button { font: 500 14px/1 -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; color: #8e8c86; background: none; border: 0; padding: 14px 18px; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; } .ds-tablist button:hover { color: #e8e6e1; } .ds-tablist button:focus-visible { outline: 2px solid #6fbf73; outline-offset: -2px; } .ds-tablist button[aria-selected='true'] { color: #e8e6e1; border-bottom-color: #6fbf73; } .ds-tabs pre { margin: 0; padding: 18px 20px; font: 13.5px/1.8 'JetBrains Mono', ui-monospace, monospace; color: #e8e6e1; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Command's Own Help",
+    "overview": "The site reads like `alfalfabrowser --help` printed on the AlfalfaCode family's warm charcoal. The list of commands is the index; every section opens with its command in a mono column and proves itself with real, captioned CLI output. Display type is a confident grotesque; everything a terminal would print is set in mono, and nothing else is.\n\nThe world is inherited from AlfalfaCode (alfalfacode.cuycoders.dev and the palette of its Mac app): dark only, warm neutrals rather than blue-black, one green as active ink, and amber reserved for the moment a person has to say yes. Depth comes from hairline borders and two near-black surface steps; only the help window lifts off the page.\n\nDensity is calm and editorial in the prose columns, tight and literal inside the terminal blocks. Motion is single-use: an output writes itself once when its section arrives, and the help row of the section being read stays highlighted.",
+    "keyCharacteristics": [
+      "Dark-only warm charcoal (`color-scheme: dark`), no light theme.",
+      "Alfalfa green is the one active ink; amber only marks what waits for approval.",
+      "Bricolage Grotesque for headings, JetBrains Mono only for commands and real output, the system sans for reading.",
+      "Flat surfaces separated by 1px hairlines; one lifted window.",
+      "Real output blocks, each captioned with its provenance."
+    ],
+    "rules": [
+      {
+        "name": "The Amber Waits Rule",
+        "body": "Amber appears only where an action is held for a person's approval. It is never emphasis, decoration or a warning colour for anything else.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Green Rule",
+        "body": "Green is the only accent that means \"active\": commands, refs, focus, selection, the primary action. Do not introduce a second accent hue for UI.",
+        "section": "colors"
+      },
+      {
+        "name": "The Mono Is Evidence Rule",
+        "body": "JetBrains Mono is set only on things a terminal would print or accept: commands, prompts, refs, paths and real output. Prose, buttons and headings never use it.",
+        "section": "typography"
+      },
+      {
+        "name": "The Help Is the Index Rule",
+        "body": "Every content section is an entry of the help: it is reachable from a help row, and it leads with its command in the mono column. A new section without a command does not belong in the command grid.",
+        "section": "layout"
+      },
+      {
+        "name": "The One Window Rule",
+        "body": "Only the help terminal floats. Output blocks, the install table and every other container stay flat with a hairline border.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep the page dark only, on Carbon with Carbon Raised for every terminal surface.",
+      "Do caption every output block with its command and its provenance, and show only real CLI output inside it.",
+      "Do reserve Amber for actions waiting on a person's approval (The Amber Waits Rule).",
+      "Do use JetBrains Mono only for commands, prompts, refs, paths and output (The Mono Is Evidence Rule).",
+      "Do separate sections with a 1px Hairline top border and fluid vertical padding.",
+      "Do let outputs animate once and only under `prefers-reduced-motion: no-preference`; with reduced motion, no JS or `?quieto`, show them complete."
+    ],
+    "donts": [
+      "Don't use Amber as emphasis, decoration or a generic warning.",
+      "Don't add drop shadows to output blocks, cards or the install table; only the help window lifts (The One Window Rule).",
+      "Don't introduce a second UI accent hue; String Blue lives only inside outputs.",
+      "Don't set prose, buttons or headings in mono.",
+      "Don't put a command section on the page without a matching row in the help index."
+    ]
+  }
+}

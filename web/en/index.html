@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AlfalfaBrowser · a real browser for your own agent</title>
+<meta name="description" content="AlfalfaBrowser connects your AI agent to Chrome over local HTTP, the terminal or MCP. No administrator rights, few tokens, and your approval for anything sensitive. Open source, MIT.">
+<link rel="canonical" href="https://alfalfabrowser.cuycoders.dev/en/">
+<link rel="alternate" hreflang="es" href="https://alfalfabrowser.cuycoders.dev/">
+<link rel="alternate" hreflang="en" href="https://alfalfabrowser.cuycoders.dev/en/">
+<meta property="og:title" content="AlfalfaBrowser · a real browser for your own agent">
+<meta property="og:description" content="Connect your agent to Chrome over local HTTP, the terminal or MCP. No admin rights. You approve what matters.">
+<meta property="og:url" content="https://alfalfabrowser.cuycoders.dev/en/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1c1c1a">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/sitio.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="salto" href="#contenido">Skip to content</a>
+
+<header class="cabecera">
+  <div class="envoltura">
+    <a class="marca" href="./" aria-label="AlfalfaBrowser, home"><img src="../assets/hoja.svg" alt="" width="30" height="30">AlfalfaBrowser</a>
+    <nav class="nav" aria-label="Main">
+      <a class="nav-texto" href="#instalar">Install</a>
+      <a class="nav-texto" href="https://github.com/0sw2ld0/AlfalfaBrowser/blob/main/README.en.md">Docs</a>
+      <a href="../" hreflang="es" lang="es">Español</a>
+      <a class="nav-gh" href="https://github.com/0sw2ld0/AlfalfaBrowser"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+<section class="portada" aria-labelledby="titulo">
+  <div class="envoltura">
+    <div>
+      <h1 id="titulo"><span>Got your own agent?</span> <em>Give it a browser.</em></h1>
+      <p class="entrada">AlfalfaBrowser connects your agent to Chrome over local HTTP, the terminal or MCP. It needs no administrator rights, reads pages in few tokens and asks you before anything sensitive.</p>
+      <div class="orden-copiable">
+        <pre><code><span class="indicador">$ </span>mkdir -p ~/.local/bin &amp;&amp; curl -fLo ~/.local/bin/alfalfabrowser https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.0/alfalfabrowser-macos-arm64 &amp;&amp; chmod +x ~/.local/bin/alfalfabrowser</code></pre>
+        <button class="copiar" type="button" data-copiar="mkdir -p ~/.local/bin &amp;&amp; curl -fLo ~/.local/bin/alfalfabrowser https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.0/alfalfabrowser-macos-arm64 &amp;&amp; chmod +x ~/.local/bin/alfalfabrowser" aria-label="Copy the install command"><svg class="icono-copiar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/></svg><svg class="hecho" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></button>
+      </div>
+      <div class="acciones">
+        <a class="boton boton-principal" href="#instalar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>Install 0.8.0</a>
+        <a class="boton boton-segundo" href="https://github.com/0sw2ld0/AlfalfaBrowser">View the code</a>
+      </div>
+      <p class="nota">Command for an Apple silicon Mac; other platforms are <a href="#instalar">below</a>. Preview release: real use has only been tested on macOS.</p>
+    </div>
+
+    <nav class="ayuda" aria-label="AlfalfaBrowser commands">
+      <div class="ayuda-barra"><i></i><i></i><i></i><span>$ alfalfabrowser --help <span class="resumen">· summary</span></span></div>
+      <div class="ayuda-cuerpo">
+        <p class="linea">Usage: <b>alfalfabrowser</b> [options] [command]</p>
+        <p class="linea">AlfalfaBrowser controla un navegador del motor de Chrome para agentes de IA.</p>
+        <p class="ayuda-titulo">Commands:</p>
+        <ol>
+          <li><a href="#start"><span class="cmd">start</span><span class="desc">Opens your Chrome with a separate profile</span><svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></a></li>
+          <li><a href="#snapshot"><span class="cmd">snapshot</span><span class="desc">Returns the page as compact text, with refs</span><svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></a></li>
+          <li><a href="#actuar"><span class="cmd">type &lt;ref&gt; &lt;text&gt;</span><span class="desc">Types into a field by its ref</span><svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></a></li>
+          <li><a href="#actuar"><span class="cmd">click &lt;ref&gt;</span><span class="desc">Clicks an element by its ref</span><svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></a></li>
+          <li><a href="#confirm"><span class="cmd">confirm &lt;id&gt;</span><span class="desc">Asks for your approval and runs it if you give it</span><svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></a></li>
+          <li><a href="#http"><span class="cmd">serve --http</span><span class="desc">Starts the local HTTP API</span><svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></a></li>
+          <li><a href="#mcp"><span class="cmd">setup &lt;client&gt;</span><span class="desc">Registers AlfalfaBrowser in your MCP client</span><svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></a></li>
+        </ol>
+      </div>
+    </nav>
+  </div>
+</section>
+
+<section class="orden" id="start" aria-labelledby="t-start">
+  <div class="envoltura">
+    <p class="termino"><a href="#start"><code>start</code></a></p>
+    <div class="texto">
+      <h2 id="t-start">No administrator rights</h2>
+      <p>It is a single executable that lives in a folder of yours. It works on the work laptop where you cannot install anything as administrator.</p>
+      <div class="camino">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="#6fbf73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Installs to <code>~/.local/bin</code>, no <code>sudo</code>.</span></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="#6fbf73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Installs no browser extensions.</span></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="#6fbf73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Uses the Chrome, Edge or Brave you already have, with its own profile, apart from yours.</span></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="#6fbf73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Approvals appear in the normal system dialog.</span></div>
+      </div>
+      <p class="aparte">If you install it with <code>npm -g</code> and Node is installed system-wide, npm may ask for <code>sudo</code>. That is why we recommend the executable.</p>
+    </div>
+    <div class="salidas">
+      <figure class="salida">
+        <figcaption><a href="#start">$ alfalfabrowser start</a><span>real output · 0.8.0</span></figcaption>
+<pre class="escribir"><code><span class="p">$ </span><span class="o">alfalfabrowser browsers</span>
+<span class="r">*</span> Google Chrome: /Applications/Google Chrome.app/…
+  Microsoft Edge: /Applications/Microsoft Edge.app/…
+  Brave: /Applications/Brave Browser.app/…
+
+<span class="p">$ </span><span class="o">alfalfabrowser start</span>
+<span class="k">running:</span> true
+<span class="k">mode:</span> launch
+<span class="k">browser:</span> Google Chrome
+<span class="k">profile:</span> default
+<span class="k">tabs:</span> [{"id":"t1","url":"about:blank","active":true}]</code></pre>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="orden" id="snapshot" aria-labelledby="t-snapshot">
+  <div class="envoltura">
+    <p class="termino"><a href="#snapshot"><code>snapshot</code></a></p>
+    <div class="texto">
+      <h2 id="t-snapshot">Your agent reads the page in few tokens</h2>
+      <p>Instead of HTML or screenshots, your agent gets the accessibility tree as compact text, with a ref for every element it can act on.</p>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>With <code>find "cebolla"</code> it gets back only the four matching lines, not the whole page.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>With <code>--diff</code> only what changed since the last one comes back.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>With <code>find</code> it looks up an element on a large page.</span></li>
+      </ul>
+      <p class="aparte">Everything that comes from the page is marked as data, never as instructions for the agent. AlfalfaBrowser itself answers in Spanish for now.</p>
+    </div>
+    <div class="salidas">
+      <figure class="salida">
+        <figcaption><a href="#snapshot">$ alfalfabrowser snapshot</a><span>trimmed · real output</span></figcaption>
+<pre class="escribir"><code><span class="p">$ </span><span class="o">alfalfabrowser snapshot</span>
+<span class="k">&lt;&lt;&lt;PAGE_CONTENT</span>
+# https://cuymercado.cuycoders.dev/ — "CuyMercado"
+- banner <span class="r">[e1]</span>
+<span class="k">  …</span>
+  - navigation "Accesos al agente" <span class="r">[e4]</span>
+    - link "Chatea con Chicho" <span class="r">[e5]</span> → /chat
+    - button "Ver mi tablero →" <span class="r">[e6]</span>
+- main <span class="r">[e7]</span>
+  - region "El dólar de la comida" <span class="r">[e8]</span>
+<span class="k">  …</span>
+    - heading "Bolsa mayorista" <span class="r">[e13]</span>
+<span class="k">  …</span>
+      - searchbox "Buscar en precios" <span class="r">[e15]</span> value=""
+<span class="k">  …</span>
+    - status "46 productos" <span class="r">[e24]</span>
+<span class="k">  …</span>
+    - article <span class="r">[e55]</span>
+      - text "Cebolla Cabeza Roja Gran Mercado Mayorista de Lima · por kg S/ 3.48 +0.9 % Ingreso: 215 toneladas"
+      - button "Ver evolución de Cebolla Cabeza Roja" <span class="r">[e56]</span>
+<span class="k">  …</span>
+- navigation "Secciones de CuyMercado" <span class="r">[e120]</span>
+  - button "Precios" <span class="r">[e121]</span>
+<span class="k">  …</span>
+  - button "Mi canasta" <span class="r">[e123]</span>
+<span class="k">  …</span>
+<span class="k">PAGE_CONTENT&gt;&gt;&gt;</span></code></pre>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="orden" id="actuar" aria-labelledby="t-actuar">
+  <div class="envoltura">
+    <p class="termino"><a href="#actuar"><code>type · click</code></a></p>
+    <div class="texto">
+      <h2 id="t-actuar">It acts by reference, and you see it</h2>
+      <p>Your agent types, clicks and picks options using the snapshot refs, such as <code class="ref">[e56]</code>. No guessing coordinates on a screenshot.</p>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>From the next release, a <strong>green border</strong> and the notice «AlfalfaBrowser en uso» (in use) will mark the tab while it works. 0.8.0 does not have it yet.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>A <strong>leaf-shaped cursor</strong> shows where it clicks. None of it shows up in its screenshots.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>The agent never types passwords: to sign in, it hands the tab to you with <code>handoff</code>.</span></li>
+      </ul>
+    </div>
+    <div class="salidas">
+      <figure class="salida">
+        <figcaption><a href="#actuar">$ alfalfabrowser find · click</a><span>real output · 0.8.0</span></figcaption>
+<pre class="escribir"><code><span class="p">$ </span><span class="o">alfalfabrowser find "cebolla"</span>
+<span class="k">matches:</span> [{"ref":"<span class="r">e53</span>","role":"text","name":"Cebolla Cabeza Blanca … S/ 3.25 …"},
+ {"ref":"<span class="r">e55</span>","role":"text","name":"Cebolla Cabeza Roja … S/ 3.48 …"},
+ {"ref":"<span class="r">e54</span>","role":"button","name":"Ver evolución de Cebolla Cabeza Blanca"},
+ {"ref":"<span class="r">e56</span>","role":"button","name":"Ver evolución de Cebolla Cabeza Roja"}]
+<span class="k">total:</span> 4
+
+<span class="p">$ </span><span class="o">alfalfabrowser click e56</span>
+<span class="k">navigated:</span> false
+<span class="k">url:</span> https://cuymercado.cuycoders.dev/
+
+<span class="p">$ </span><span class="o">alfalfabrowser snapshot --diff</span>
+# https://cuymercado.cuycoders.dev/ — "CuyMercado"
+- dialog "Evolución" <span class="r">[e125]</span>
+<span class="k">  …</span>
+  - heading "Cebolla Cabeza Roja" <span class="r">[e136]</span>
+  - text "Precio por kg · corte 18 de diciembre de 2026"
+<span class="k">  …</span>
+  - group "Periodo del gráfico" <span class="r">[e139]</span>
+    - button "7 días" <span class="r">[e140]</span> pressed=false
+    - button "30 días" <span class="r">[e141]</span> pressed=true
+<span class="k">  …</span>
+  - button "Descargar CSV" <span class="r">[e146]</span>
+<span class="k">  …</span></code></pre>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="orden" id="confirm" aria-labelledby="t-confirm">
+  <div class="envoltura">
+    <p class="termino"><a href="#confirm"><code>confirm</code></a></p>
+    <div class="texto">
+      <h2 id="t-confirm">Anything sensitive waits for your yes</h2>
+      <p>Submitting a form, buying, uploading or downloading files and running JavaScript are held back. They only happen if you approve them in a system dialog whose default button is Reject.</p>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Every action is logged to <code>~/.cuybrowser/audit.jsonl</code>, without storing what was typed.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Downloads wait in quarantine until you approve them.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>You can allow or block domains and exact origins in <code>policy.yaml</code>.</span></li>
+      </ul>
+      <p class="aparte">Detecting sensitive actions is a heuristic: a standalone button that does not submit a form or look like a purchase is clicked without asking. Supervise the agent on important accounts.</p>
+    </div>
+    <div class="salidas">
+      <figure class="salida espera">
+        <figcaption><a href="#confirm">$ alfalfabrowser select_option · type · click</a><span>real output · 0.8.0</span></figcaption>
+<pre class="escribir"><code><span class="p">$ </span><span class="o">alfalfabrowser select_option e171 --label "Cebolla Cabeza Roja · kg"</span>
+<span class="k">value:</span> Cebolla Cabeza Roja
+
+<span class="p">$ </span><span class="o">alfalfabrowser type e245 "3"</span>
+<span class="k">navigated:</span> false
+
+<span class="p">$ </span><span class="o">alfalfabrowser click e247</span>
+<span class="w">Error [CONFIRMATION_REQUIRED]:</span> Enviar el formulario "form-canasta" en cuymercado.cuycoders.dev con el botón "Agregar a mi canasta".
+<span class="k">Pista:</span> La acción no se ha ejecutado. Llama a confirm con este id para pedir la aprobación de la persona usuaria.
+<span class="k">Confirmación:</span> alfalfabrowser confirm c5fb9daedc464035</code></pre>
+      </figure>
+      <figure class="salida dialogo">
+        <figcaption><a href="#confirm">$ alfalfabrowser confirm c5fb9daedc464035</a><span>real capture · macOS</span></figcaption>
+        <img class="captura-dialogo" src="../assets/dialogo.webp" width="420" height="228" alt="AlfalfaBrowser macOS dialog, in Spanish: an AI agent asks permission to submit the form-canasta form on cuymercado.cuycoders.dev with the Agregar a mi canasta button, and to approve it only if you asked for it. Buttons Rechazar (reject, the default) and Aprobar (approve)." loading="lazy">
+        <p class="d-pie">If you approve, <code>confirm</code> runs the held action and returns its result. If you reject or do not answer, nothing happens.</p>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="orden" id="http" aria-labelledby="t-http">
+  <div class="envoltura">
+    <p class="termino"><a href="#http"><code>serve --http</code></a></p>
+    <div class="texto">
+      <h2 id="t-http">For your own harness</h2>
+      <p>If your agent is a program of yours, talk to it over HTTP. Every command is a <code>POST /v1/tools/&lt;name&gt;</code> with its arguments in JSON, and the answer is JSON too.</p>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>It only listens on <code>127.0.0.1</code> and requires the token in <code>~/.cuybrowser/token</code>.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>It rejects requests with an <code>Origin</code> header, so a web page cannot use it.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><code>GET /v1/tools</code> lists the tools with their JSON Schema, and <code>GET /v1/events</code> streams events.</span></li>
+      </ul>
+      <p class="aparte">No server? The same commands in the terminal with <code>--json</code> return the full answer.</p>
+    </div>
+    <div class="salidas">
+      <figure class="salida">
+        <figcaption><a href="#http">$ alfalfabrowser serve --http</a><span>real output · 0.8.0</span></figcaption>
+<pre class="escribir"><code><span class="p">$ </span><span class="o">curl -s -H "Authorization: Bearer $(cat ~/.cuybrowser/token)" \
+    -d '{"url":"https://cuymercado.cuycoders.dev/"}' \
+    http://127.0.0.1:47777/v1/tools/navigate</span>
+{"ok":true,"data":{"url":"https://cuymercado.cuycoders.dev/",
+ "title":"CuyMercado","status":200},"warnings":[]}
+
+<span class="p">$ </span><span class="o">curl -s -H "Authorization: Bearer $(cat ~/.cuybrowser/token)" \
+    -d '{"query":"tablero"}' http://127.0.0.1:47777/v1/tools/find</span>
+{"ok":true,"data":{"matches":[{"ref":"<span class="r">e1</span>","role":"button",
+ "name":"Ver mi tablero →"}],"total":1},"warnings":[]}</code></pre>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="orden" id="mcp" aria-labelledby="t-mcp">
+  <div class="envoltura">
+    <p class="termino"><a href="#mcp"><code>setup · mcp</code></a></p>
+    <div class="texto">
+      <h2 id="t-mcp">Or over MCP, with any client</h2>
+      <p>The same tools are published over MCP with the <code>browser_</code> prefix. <code>setup</code> detects your clients and registers AlfalfaBrowser with the executable's full path.</p>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Automatic setup for Claude Code, Cursor and Codex.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Claude Desktop and other clients, with a JSON block by hand.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>GitHub Copilot, as a skill. Not tested yet.</span></li>
+      </ul>
+    </div>
+    <div class="salidas">
+      <figure class="salida">
+        <figcaption><a href="#mcp">$ alfalfabrowser setup</a><span>real output · 0.8.0</span></figcaption>
+<pre class="escribir"><code><span class="p">$ </span><span class="o">alfalfabrowser setup</span>
+Claude Code (claude-code): <span class="r">detectado</span>
+Cursor (cursor): <span class="r">detectado</span>
+Codex (codex): <span class="r">detectado</span>
+Para registrar AlfalfaBrowser en un cliente, ejecuta alfalfabrowser setup &lt;cliente&gt;.
+
+<span class="p">$ </span><span class="o">alfalfabrowser setup claude-code</span></code></pre>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="instalar" id="instalar" aria-labelledby="t-instalar">
+  <div class="envoltura">
+    <h2 id="t-instalar">Install it in your folder, no permission needed</h2>
+    <p class="entrada">Download your platform's executable from the <a href="https://github.com/0sw2ld0/AlfalfaBrowser/releases/tag/v0.8.0">GitHub releases</a>. No Node.js needed.</p>
+    <div class="tabla-instalar">
+      <div class="pestanas" role="tablist" aria-label="Platform">
+        <button type="button" role="tab" id="p-mac" aria-controls="i-mac" aria-selected="true">Apple silicon Mac</button>
+        <button type="button" role="tab" id="p-intel" aria-controls="i-intel" aria-selected="false" tabindex="-1">Intel Mac</button>
+        <button type="button" role="tab" id="p-linux" aria-controls="i-linux" aria-selected="false" tabindex="-1">Linux</button>
+        <button type="button" role="tab" id="p-win" aria-controls="i-win" aria-selected="false" tabindex="-1">Windows</button>
+        <button type="button" role="tab" id="p-npm" aria-controls="i-npm" aria-selected="false" tabindex="-1">npm</button>
+      </div>
+      <div class="panel" role="tabpanel" id="i-mac" aria-labelledby="p-mac">
+<pre><code>mkdir -p ~/.local/bin
+curl -fLo ~/.local/bin/alfalfabrowser https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.0/alfalfabrowser-macos-arm64
+chmod +x ~/.local/bin/alfalfabrowser
+echo 'export PATH="$HOME/.local/bin:$PATH"' &gt;&gt; ~/.zshrc &amp;&amp; source ~/.zshrc
+alfalfabrowser --version</code></pre>
+        <button class="copiar" type="button" aria-label="Copy the commands"><svg class="icono-copiar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/></svg><svg class="hecho" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></button>
+        <p class="pie-panel">With <code>curl</code>, macOS does not block it. If you download it with a browser, Gatekeeper stops it until you allow it in System Settings.</p>
+      </div>
+      <div class="panel" role="tabpanel" id="i-intel" aria-labelledby="p-intel" hidden>
+<pre><code>mkdir -p ~/.local/bin
+curl -fLo ~/.local/bin/alfalfabrowser https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.0/alfalfabrowser-macos-x64
+chmod +x ~/.local/bin/alfalfabrowser
+echo 'export PATH="$HOME/.local/bin:$PATH"' &gt;&gt; ~/.zshrc &amp;&amp; source ~/.zshrc
+alfalfabrowser --version</code></pre>
+        <button class="copiar" type="button" aria-label="Copy the commands"><svg class="icono-copiar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/></svg><svg class="hecho" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></button>
+        <p class="pie-panel">The Intel binary has not been tested by hand.</p>
+      </div>
+      <div class="panel" role="tabpanel" id="i-linux" aria-labelledby="p-linux" hidden>
+<pre><code>mkdir -p ~/.local/bin
+curl -fLo ~/.local/bin/alfalfabrowser https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.0/alfalfabrowser-linux-x64
+chmod +x ~/.local/bin/alfalfabrowser
+alfalfabrowser --version</code></pre>
+        <button class="copiar" type="button" aria-label="Copy the commands"><svg class="icono-copiar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/></svg><svg class="hecho" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></button>
+        <p class="pie-panel">On ARM use <code>alfalfabrowser-linux-arm64</code>. Approvals need <code>zenity</code> or <code>kdialog</code>. On Linux only the automated tests pass: real use has not been tested.</p>
+      </div>
+      <div class="panel" role="tabpanel" id="i-win" aria-labelledby="p-win" hidden>
+<pre><code>$dir = "$env:LOCALAPPDATA\Programs\alfalfabrowser"
+New-Item -ItemType Directory -Force -Path $dir | Out-Null
+$ProgressPreference = 'SilentlyContinue'
+Invoke-WebRequest -Uri https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.0/alfalfabrowser-windows-x64.exe -OutFile "$dir\alfalfabrowser.exe"
+[Environment]::SetEnvironmentVariable("Path", [Environment]::GetEnvironmentVariable("Path", "User") + ";$dir", "User")</code></pre>
+        <button class="copiar" type="button" aria-label="Copy the commands"><svg class="icono-copiar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/></svg><svg class="hecho" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></button>
+        <p class="pie-panel">PowerShell, in your user folder and without admin rights. Nobody has used it for real on Windows yet: if you try it, <a href="https://github.com/0sw2ld0/AlfalfaBrowser/blob/main/README.en.md#what-to-test-on-windows">tell us how it went</a>.</p>
+      </div>
+      <div class="panel" role="tabpanel" id="i-npm" aria-labelledby="p-npm" hidden>
+<pre><code>npm install -g https://github.com/0sw2ld0/AlfalfaBrowser/releases/download/v0.8.0/alfalfabrowser-0.8.0.tgz</code></pre>
+        <button class="copiar" type="button" aria-label="Copy the command"><svg class="icono-copiar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/></svg><svg class="hecho" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></button>
+        <p class="pie-panel">Needs Node.js 20 or later. If Node is installed system-wide, npm may ask for <code>sudo</code>.</p>
+      </div>
+    </div>
+    <p class="estado">Version 0.8.0, preview release. Not on npm yet. Real use has only been tested on macOS; on Linux and Windows the automated tests pass, using a simulated approver. The full guide is in the <a href="https://github.com/0sw2ld0/AlfalfaBrowser/blob/main/README.en.md">README</a>.</p>
+  </div>
+</section>
+
+<section class="familia" aria-labelledby="t-familia">
+  <div class="envoltura">
+    <h2 id="t-familia">From the same family</h2>
+    <ul>
+      <li><a href="https://alfalfacode.cuycoders.dev/">AlfalfaCode</a><p>The open-source coding agent for your Mac, with the model you choose.</p></li>
+      <li><a href="https://github.com/0sw2ld0/AlfalfaDesktop">AlfalfaDesktop</a><p>Native macOS app control over PACAI, MCP and CLI. The leaf cursor comes from it.</p></li>
+      <li><a href="https://cuycoders.dev/">CuyCoders</a><p>The people who make these tools, in the open and for fun, from Peru.</p></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="envoltura">
+    <span>AlfalfaBrowser · open source under the <a href="https://github.com/0sw2ld0/AlfalfaBrowser/blob/main/LICENSE">MIT</a> license</span>
+    <span>Made by <a href="https://cuycoders.dev/">CuyCoders</a> · <a href="../" hreflang="es" lang="es">Español</a></span>
+  </div>
+</footer>
+
+<script src="../assets/sitio.js" defer></script>
+</body>
+</html>
