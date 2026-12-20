@@ -22,16 +22,26 @@ export const PURCHASE_TEXT =
   /\b(pagar|comprar|compra ahora|finalizar compra|realizar pedido|confirmar pedido|checkout|pay|pay now|buy|buy now|purchase|place order|complete order)\b/i;
 const PURCHASE_URL = /(checkout|payment|\/pago|\/pagar|\/cart\/pay)/i;
 
+/**
+ * Un envío con método «dialog» (method="dialog" en el formulario, o formmethod="dialog" en el botón que lo envía)
+ * solo cierra el <dialog> que lo contiene y no hace ninguna petición, así que no cuenta como envío. Un formmethod
+ * del botón manda sobre el method del formulario, como en el navegador. En un envío implícito (Enter en un campo),
+ * el botón que envía es el primero de tipo submit del formulario.
+ */
 const CLASSIFY = `function(){
   const control=this.closest?.('button,input,a,[role=button],[role=link]')||this;
   const tag=control.tagName;
   const type=(control.getAttribute?.('type')||'').toLowerCase();
   const form=control.form||control.closest?.('form')||null;
-  const isSubmitButton=(tag==='BUTTON'&&control.type==='submit')||(tag==='INPUT'&&(type==='submit'||type==='image'));
+  const submitType=(el)=>(el.tagName==='BUTTON'&&el.type==='submit')||(el.tagName==='INPUT'&&(el.type==='submit'||el.type==='image'));
+  const isSubmitButton=submitType(control);
   const isTextInput=tag==='INPUT'&&!['checkbox','radio','button','reset','file','hidden','range','color','submit','image'].includes(type);
+  const submitter=isSubmitButton?control:(form&&isTextInput?Array.from(form.elements||[]).find(submitType)||null:null);
+  const method=submitter&&submitter.hasAttribute('formmethod')?submitter.getAttribute('formmethod'):form?.getAttribute('method');
+  const closesDialog=String(method||'').trim().toLowerCase()==='dialog';
   const label=form?(form.getAttribute('aria-label')||form.getAttribute('name')||form.getAttribute('id')||''):'';
   const text=control.innerText||control.value||control.getAttribute?.('aria-label')||'';
-  return {submit:Boolean(form&&isSubmitButton),implicit_submit:Boolean(form&&isTextInput),form:String(label),text:String(text)};
+  return {submit:Boolean(form&&isSubmitButton&&!closesDialog),implicit_submit:Boolean(form&&isTextInput&&!closesDialog),form:String(label),text:String(text)};
 }`;
 
 const ATTRIBUTES = `function(){
