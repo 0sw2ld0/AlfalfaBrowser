@@ -36,6 +36,23 @@ typography:
     fontWeight: 650
     lineHeight: 1.06
     letterSpacing: "-0.025em"
+  headline-sm:
+    fontFamily: "Bricolage Grotesque, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(26px, 2.8vw, 36px)"
+    fontWeight: 650
+    lineHeight: 1.06
+    letterSpacing: "-0.025em"
+  wordmark:
+    fontFamily: "Bricolage Grotesque, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "19px"
+    fontWeight: 650
+    lineHeight: 1
+    letterSpacing: "-0.02em"
+  body-sm:
+    fontFamily: "-apple-system, BlinkMacSystemFont, Segoe UI, system-ui, sans-serif"
+    fontSize: "16px"
+    fontWeight: 400
+    lineHeight: 1.6
   title:
     fontFamily: "Bricolage Grotesque, ui-sans-serif, system-ui, sans-serif"
     fontSize: "21px"

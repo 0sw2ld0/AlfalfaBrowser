@@ -12,7 +12,7 @@ Web: [alfalfabrowser.cuycoders.dev](https://alfalfabrowser.cuycoders.dev) · [En
 - **Sin permisos de administrador.** Es un solo ejecutable que vive en una carpeta de tu usuario (`~/.local/bin`, `%LOCALAPPDATA%\Programs`), sin `sudo`. No instala extensiones. Usa el Chrome, Edge, Brave… que ya tienes, con un perfil propio, aparte del tuyo. Las aprobaciones salen en el diálogo normal del sistema; en macOS, con `osascript`, sin pedir el permiso de Accesibilidad.
 - **Tú apruebas lo delicado.** Enviar formularios, comprar, subir o descargar archivos y ejecutar JavaScript esperan a que digas que sí.
 - **Pocos tokens.** El agente lee un snapshot compacto de la página, con refs para actuar sobre cada elemento. Con `--diff` ve solo lo que cambió y con `find` busca un elemento en una página grande.
-- **Ves lo que hace.** Un borde verde y el aviso «AlfalfaBrowser en uso» marcan la pestaña, y un cursor con forma de hoja señala dónde pulsa. Nada de eso aparece en las capturas.
+- **Ves lo que hace.** Un cursor con forma de hoja señala dónde pulsa. Desde la próxima versión, además, un borde verde y el aviso «AlfalfaBrowser en uso» marcan la pestaña: ya está en `main`, pero no en la 0.8.0. Nada de eso aparece en las capturas.
 
 ## Índice
 
@@ -282,7 +282,7 @@ alfalfabrowser daemon stop
 
 Al hacer clic o pasar sobre un elemento en una ventana abierta por AlfalfaBrowser, aparece la hoja de [AlfalfaDesktop 0.1.1](https://github.com/0sw2ld0/AlfalfaDesktop/tree/v0.1.1). La punta indica el punto de interacción.
 
-En esas mismas ventanas, un borde verde y el aviso «AlfalfaBrowser en uso» señalan la pestaña mientras el agente navega, interactúa con la página o espera un cambio. El aviso desaparece al terminar o al ceder el control.
+Desde la próxima versión (ya está en `main`, no en la 0.8.0), en esas mismas ventanas un borde verde y el aviso «AlfalfaBrowser en uso» señalan la pestaña mientras el agente navega, interactúa con la página o espera un cambio. El aviso desaparece al terminar o al ceder el control.
 
 El borde, el aviso y la hoja quedan fuera de las capturas de la herramienta, que conservan la imagen limpia de la página.
 

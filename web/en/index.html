@@ -159,7 +159,7 @@
       <h2 id="t-actuar">It acts by reference, and you see it</h2>
       <p>Your agent types, clicks and picks options using the snapshot refs, such as <code class="ref">[e56]</code>. No guessing coordinates on a screenshot.</p>
       <ul>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>While it works, a <strong>green border</strong> and the notice «AlfalfaBrowser en uso» (in use) mark the tab.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>From the next release, a <strong>green border</strong> and the notice «AlfalfaBrowser en uso» (in use) will mark the tab while it works. 0.8.0 does not have it yet.</span></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>A <strong>leaf-shaped cursor</strong> shows where it clicks. None of it shows up in its screenshots.</span></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>The agent never types passwords: to sign in, it hands the tab to you with <code>handoff</code>.</span></li>
       </ul>
@@ -224,12 +224,8 @@
 <span class="k">Confirmación:</span> alfalfabrowser confirm c5fb9daedc464035</code></pre>
       </figure>
       <figure class="salida dialogo">
-        <figcaption><a href="#confirm">$ alfalfabrowser confirm c5fb9daedc464035</a><span>recreation · real capture pending</span></figcaption>
-        <div class="ventana-dialogo" role="img" aria-label="AlfalfaBrowser system dialog with the buttons Rechazar (reject) and Aprobar (approve); Rechazar is the default">
-          <p class="d-titulo">AlfalfaBrowser</p>
-          <p class="d-texto">Enviar el formulario "form-canasta" en cuymercado.cuycoders.dev con el botón "Agregar a mi canasta".</p>
-          <div class="d-botones"><span class="d-boton d-defecto">Rechazar</span><span class="d-boton">Aprobar</span></div>
-        </div>
+        <figcaption><a href="#confirm">$ alfalfabrowser confirm c5fb9daedc464035</a><span>real capture · macOS</span></figcaption>
+        <img class="captura-dialogo" src="../assets/dialogo.webp" width="420" height="228" alt="AlfalfaBrowser macOS dialog, in Spanish: an AI agent asks permission to submit the form-canasta form on cuymercado.cuycoders.dev with the Agregar a mi canasta button, and to approve it only if you asked for it. Buttons Rechazar (reject, the default) and Aprobar (approve)." loading="lazy">
         <p class="d-pie">If you approve, <code>confirm</code> runs the held action and returns its result. If you reject or do not answer, nothing happens.</p>
       </figure>
     </div>

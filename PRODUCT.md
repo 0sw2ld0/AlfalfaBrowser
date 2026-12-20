@@ -26,7 +26,7 @@ AlfalfaBrowser lets an AI agent drive a Chrome-engine browser (Chrome, Edge, Bra
 - No administrator permission: one executable in a user folder (`~/.local/bin`, `%LOCALAPPDATA%\Programs`), no `sudo`, no browser extension, uses the browser already installed with its own isolated profile. Approvals use the normal system dialog (`osascript` on macOS).
 - The person approves what matters: form submits, purchases, uploads, downloads and JavaScript wait for a yes in a system dialog.
 - Few tokens: compact accessibility snapshot with refs (`e5`), `snapshot --diff`, `find`.
-- Visible: a green border and the notice «AlfalfaBrowser en uso» mark the tab while the agent works, and a leaf cursor (from AlfalfaDesktop) shows where it acts; none of it appears in the tool's screenshots.
+- Visible (border and notice only from the next release; 0.8.0 ships the leaf cursor alone): a green border and the notice «AlfalfaBrowser en uso» mark the tab while the agent works, and a leaf cursor (from AlfalfaDesktop) shows where it acts; none of it appears in the tool's screenshots.
 
 ## Operating Context
 

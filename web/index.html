@@ -159,7 +159,7 @@
       <h2 id="t-actuar">Actúa por referencia, y tú lo ves</h2>
       <p>Tu agente escribe, pulsa y elige opciones usando las refs del snapshot, como <code class="ref">[e56]</code>. No adivina coordenadas en una captura.</p>
       <ul>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Mientras trabaja, un <strong>borde verde</strong> y el aviso «AlfalfaBrowser en uso» marcan la pestaña.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Desde la próxima versión, un <strong>borde verde</strong> y el aviso «AlfalfaBrowser en uso» marcarán la pestaña mientras trabaja. La 0.8.0 todavía no lo trae.</span></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Un <strong>cursor con forma de hoja</strong> señala dónde pulsa. Nada de eso sale en sus capturas.</span></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>El agente no escribe contraseñas: para un inicio de sesión te cede la pestaña con <code>handoff</code>.</span></li>
       </ul>
@@ -224,12 +224,8 @@
 <span class="k">Confirmación:</span> alfalfabrowser confirm c5fb9daedc464035</code></pre>
       </figure>
       <figure class="salida dialogo">
-        <figcaption><a href="#confirm">$ alfalfabrowser confirm c5fb9daedc464035</a><span>recreación · captura real pendiente</span></figcaption>
-        <div class="ventana-dialogo" role="img" aria-label="Diálogo del sistema de AlfalfaBrowser, con los botones Rechazar y Aprobar; Rechazar es el botón por defecto">
-          <p class="d-titulo">AlfalfaBrowser</p>
-          <p class="d-texto">Enviar el formulario "form-canasta" en cuymercado.cuycoders.dev con el botón "Agregar a mi canasta".</p>
-          <div class="d-botones"><span class="d-boton d-defecto">Rechazar</span><span class="d-boton">Aprobar</span></div>
-        </div>
+        <figcaption><a href="#confirm">$ alfalfabrowser confirm c5fb9daedc464035</a><span>captura real · macOS</span></figcaption>
+        <img class="captura-dialogo" src="assets/dialogo.webp" width="420" height="228" alt="Diálogo de macOS de AlfalfaBrowser: «Un agente de IA pide permiso para esta acción: Enviar el formulario "form-canasta" en cuymercado.cuycoders.dev con el botón "Agregar a mi canasta". Apruébala solo si la has pedido tú.» Botones Rechazar, el de por defecto, y Aprobar." loading="lazy">
         <p class="d-pie">Si apruebas, <code>confirm</code> ejecuta la acción retenida y devuelve su resultado. Si rechazas o no contestas, no se hace nada.</p>
       </figure>
     </div>

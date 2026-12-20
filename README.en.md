@@ -12,7 +12,7 @@ Website: [alfalfabrowser.cuycoders.dev](https://alfalfabrowser.cuycoders.dev) ·
 - **No admin rights.** It is a single executable that lives in a folder of your user account (`~/.local/bin`, `%LOCALAPPDATA%\Programs`), with no `sudo`. It installs no extensions. It uses the Chrome, Edge, Brave… you already have, with its own profile, separate from yours. Approvals appear in the normal system dialog; on macOS, through `osascript`, without asking for the Accessibility permission.
 - **You approve what is sensitive.** Submitting forms, buying, uploading or downloading files and running JavaScript wait until you say yes.
 - **Few tokens.** The agent reads a compact snapshot of the page, with refs to act on each element. With `--diff` it sees only what changed, and with `find` it looks for an element on a large page.
-- **You see what it does.** A green border and the notice "AlfalfaBrowser en uso" ("AlfalfaBrowser in use") mark the tab, and a leaf-shaped cursor shows where it clicks. None of that appears in screenshots.
+- **You see what it does.** A leaf-shaped cursor shows where it clicks. From the next release, a green border and the notice "AlfalfaBrowser en uso" ("AlfalfaBrowser in use") also mark the tab: it is already on `main`, but not in 0.8.0. None of that appears in screenshots.
 
 ## Contents
 
@@ -282,7 +282,7 @@ alfalfabrowser daemon stop
 
 When it clicks or hovers over an element in a window opened by AlfalfaBrowser, the leaf from [AlfalfaDesktop 0.1.1](https://github.com/0sw2ld0/AlfalfaDesktop/tree/v0.1.1) appears. Its tip marks the point of interaction.
 
-In those same windows, a green border and the notice "AlfalfaBrowser en uso" ("AlfalfaBrowser in use") mark the tab while the agent navigates, interacts with the page or waits for a change. The notice disappears when it finishes or hands over control.
+From the next release (already on `main`, not in 0.8.0), in those same windows a green border and the notice "AlfalfaBrowser en uso" ("AlfalfaBrowser in use") mark the tab while the agent navigates, interacts with the page or waits for a change. The notice disappears when it finishes or hands over control.
 
 The border, the notice and the leaf are left out of the tool's screenshots, which keep a clean image of the page.
 
