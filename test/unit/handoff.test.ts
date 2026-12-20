@@ -3,7 +3,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { Core } from "../../src/core/core.js";
-import { dialogCommands, type ApprovalRequest, type Decision } from "../../src/core/security/approver.js";
+import { dialogCommands, dialogMessage, type ApprovalRequest, type Decision } from "../../src/core/security/approver.js";
 import handoff from "../../src/tools/handoff.js";
 import { tools } from "../../src/tools/index.js";
 
@@ -108,17 +108,22 @@ describe("relevo", () => {
 
 it("el diálogo de relevo tiene Continuar/Cancelar y nunca interpola texto de página en código", () => {
   const hostile = '"; do shell script "evil"';
-  const mac = dialogCommands("darwin", hostile, 120, {}, "handoff")[0]!;
-  expect(mac.args).toContain(hostile);
-  expect(mac.args.filter((_, i) => mac.args[i - 1] === "-e").join(" ")).not.toContain(hostile);
-  expect(mac.interpret(0, "Continuar|false")).toBe("approved");
-  expect(mac.interpret(0, "Continuar|true")).toBe("denied");
-  expect(mac.interpret(0, "Cancelar|false")).toBe("denied");
-  const windows = dialogCommands("win32", hostile, 120, {}, "handoff")[0]!;
-  expect(windows.env?.CUYBROWSER_DIALOG_TEXT).toBe(hostile);
+  const message = dialogMessage("handoff", hostile);
+  const [alert, classic] = dialogCommands("darwin", message, 120, {}, "handoff");
+  for (const mac of [alert!, classic!]) {
+    expect(mac.args.some((arg) => arg.includes(hostile))).toBe(true);
+    expect(mac.args.filter((_, i) => mac.args[i - 1] === "-e").join(" ")).not.toContain(hostile);
+    expect(mac.interpret(0, "Continuar|false")).toBe("approved");
+    expect(mac.interpret(0, "Cancelar|false")).toBe("denied");
+    expect(mac.interpret(0, "|true")).toBe("denied");
+  }
+  expect(alert!.args).toContain("Cancelar");
+  expect(classic!.interpret(0, "Continuar|true")).toBe("denied");
+  const windows = dialogCommands("win32", message, 120, {}, "handoff")[0]!;
+  expect(windows.env?.CUYBROWSER_DIALOG_TEXT).toContain(hostile);
   expect(windows.args.join(" ")).toContain("Continuar");
   expect(windows.args.join(" ")).not.toContain(hostile);
-  const linux = dialogCommands("linux", hostile, 120, { DISPLAY: ":0" }, "handoff");
+  const linux = dialogCommands("linux", message, 120, { DISPLAY: ":0" }, "handoff");
   expect(linux[0]!.args).toContain("--ok-label=Continuar");
   expect(linux[1]!.args).toContain("Cancelar");
 });
