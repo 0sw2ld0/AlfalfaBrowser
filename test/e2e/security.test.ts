@@ -189,6 +189,40 @@ describe("confirmación humana", () => {
     expect(await pageUrl()).toContain("/checkout");
   });
 
+  it("no pide aprobación para cerrar un <dialog> con method=dialog", async () => {
+    await open("dialogo");
+    expect(await pageTitle()).toBe("Evolución");
+    const reopen = async () => {
+      expect((await call("click", { ref: await refOf('"Abrir evolución"') })).ok).toBe(true);
+      expect(await pageTitle()).toBe("Evolución");
+    };
+
+    expect((await call("click", { ref: await refOf('"Cerrar"') })).ok).toBe(true);
+    expect(await pageTitle()).toBe("Cerrado: cerrar");
+
+    // Enter en un campo envía con el primer botón submit, que también es de tipo dialog.
+    await reopen();
+    expect((await call("type", { ref: await refOf('"Nota"'), text: "sube", submit: true })).ok).toBe(true);
+    expect(await pageTitle()).toBe("Cerrado: cerrar");
+    await reopen();
+    expect((await call("type", { ref: await refOf('"Nota"'), text: "baja" })).ok).toBe(true);
+    expect((await call("press_key", { key: "Enter" })).ok).toBe(true);
+    expect(await pageTitle()).toBe("Cerrado: cerrar");
+
+    // formmethod="post" en el botón manda sobre el method="dialog" del formulario.
+    await reopen();
+    const save = await call("click", { ref: await refOf('"Guardar en el servidor"') });
+    requirement(save);
+    expect(save.error.message).toContain('"Guardar en el servidor"');
+    expect(await pageTitle()).toBe("Evolución");
+
+    const subscribe = await call("click", { ref: await refOf('"Suscribirse"') });
+    requirement(subscribe);
+    expect(subscribe.error.message).toContain('"Boletín"');
+    requirement(await call("type", { ref: await refOf('"Correo del boletín"'), text: "a@b.c", submit: true }));
+    expect(await pageUrl()).toContain("/dialogo");
+  });
+
   it("el CLI solo aprueba con approval: cli", async () => {
     await open("login");
     const id = requirement(await call("click", { ref: await refOf('button "Entrar"') }));
